@@ -57,9 +57,9 @@ export const WEB_ASSISTANT_KEY = "huqxA55BsjIcxLNmc65V_O4LLu2H3HXHWyX1K7W-OTI";
  * appears. Never escalate the wording.
  */
 export const PDPL_LINE_AR =
-  "مصمّم بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL) — بياناتك مخزّنة في منطقة الخليج، مع إفصاح كامل عن أماكن المعالجة.";
+  "مصمّم بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL) — بياناتك مخزّنة داخل السعودية، مع إفصاح كامل عن أماكن المعالجة.";
 export const PDPL_LINE_EN =
-  "Designed to comply with Saudi Arabia's Personal Data Protection Law (PDPL) — your data stored in the Gulf region, with full disclosure of where processing happens.";
+  "Designed to comply with Saudi Arabia's Personal Data Protection Law (PDPL) — your data stored in Saudi Arabia, with full disclosure of where processing happens.";
 
 /** The §1 canonical positioning sentence — identical every time it appears. */
 export const POSITIONING_AR =

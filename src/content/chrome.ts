@@ -70,6 +70,7 @@ export const chrome = {
           { label: "شروط الخدمة", path: "terms" },
           { label: "اتفاقية معالجة البيانات", path: "dpa" },
           { label: "سياسة الاسترداد والإلغاء", path: "refund-policy" },
+          { label: "تعليمات حذف البيانات", path: "data-deletion" },
         ],
       },
       contact: "تواصل",
@@ -143,6 +144,7 @@ export const chrome = {
           { label: "Terms of service", path: "terms" },
           { label: "Data processing agreement", path: "dpa" },
           { label: "Refund & Cancellation Policy", path: "refund-policy" },
+          { label: "Data deletion instructions", path: "data-deletion" },
         ],
       },
       // Not "Contact": the Company column already has a Contact link.

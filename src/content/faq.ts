@@ -115,11 +115,11 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "وين تنحفظ بيانات مكالماتي؟",
-          a: "بياناتك في صوت نجدي تنحفظ في منطقة الخليج (الدوحة)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، مع إفصاح كامل عن أماكن معالجة الصوت والذكاء الاصطناعي في سياسة الخصوصية.",
+          a: "بياناتك في صوت نجدي تنحفظ داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، مع إفصاح كامل عن أماكن معالجة الصوت والذكاء الاصطناعي في سياسة الخصوصية.",
         },
         {
           q: "متوافقين مع نظام حماية البيانات الشخصية (PDPL)؟",
-          a: "صوت نجدي مصمّم بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL) — بياناتك مخزّنة في منطقة الخليج، مع إفصاح كامل عن أماكن المعالجة. ويدعم ذلك سجل تدقيق غير قابل للتعديل وصلاحيات محددة لكل موظف.",
+          a: "صوت نجدي مصمّم بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL) — بياناتك مخزّنة داخل السعودية، مع إفصاح كامل عن أماكن المعالجة. ويدعم ذلك سجل تدقيق غير قابل للتعديل وصلاحيات محددة لكل موظف.",
         },
       ],
     },
@@ -242,11 +242,11 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "Where is my call data stored?",
-          a: "Saut Najdi stores your data in the Gulf region (Doha), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. The privacy policy fully discloses where speech and AI processing happen.",
+          a: "Saut Najdi stores your data in Saudi Arabia (Dammam), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. The privacy policy fully discloses where speech and AI processing happen.",
         },
         {
           q: "Are you compliant with the Saudi PDPL?",
-          a: "Saut Najdi is designed to comply with Saudi Arabia's Personal Data Protection Law (PDPL) — your data stored in the Gulf region with full disclosure of where processing happens, an append-only audit log, and defined roles for every employee.",
+          a: "Saut Najdi is designed to comply with Saudi Arabia's Personal Data Protection Law (PDPL) — your data stored in Saudi Arabia with full disclosure of where processing happens, an append-only audit log, and defined roles for every employee.",
         },
       ],
     },

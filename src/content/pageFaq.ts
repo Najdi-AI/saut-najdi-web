@@ -214,11 +214,11 @@ export const securityFaq: Record<Locale, FaqItem[]> = {
   ar: [
     {
       q: "أين تُخزَّن بيانات مكالماتي تحديداً؟",
-      a: "التخزين الدائم في منطقة الخليج (الدوحة) عبر شبكة خاصة، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات.",
+      a: "التخزين الدائم داخل السعودية (الدمام) عبر شبكة خاصة، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات.",
     },
     {
       q: "هل تُعالَج البيانات داخل السعودية؟",
-      a: "التخزين الدائم في منطقة الخليج، والمعالجة اللحظية للصوت والذكاء الاصطناعي عبر مزوّدين عالميين — ونفصح عن ذلك لأن النظام يتطلب الإفصاح عن النقل عبر الحدود.",
+      a: "التخزين الدائم داخل السعودية، والمعالجة اللحظية للصوت والذكاء الاصطناعي عبر مزوّدين عالميين — ونفصح عن ذلك لأن النظام يتطلب الإفصاح عن النقل عبر الحدود.",
     },
     {
       q: "من يستطيع الاطلاع على مكالمات منشأتي؟",
@@ -232,11 +232,11 @@ export const securityFaq: Record<Locale, FaqItem[]> = {
   en: [
     {
       q: "Where exactly is my call data stored?",
-      a: "Permanent storage is in the Gulf region (Doha) over private networking, and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise.",
+      a: "Permanent storage is in Saudi Arabia (Dammam) over private networking, and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise.",
     },
     {
       q: "Is data processed inside Saudi Arabia?",
-      a: "Permanent storage is in the Gulf region, while realtime speech and AI processing transits global providers. We disclose that fully, because disclosing cross-border transfer is what the PDPL requires.",
+      a: "Permanent storage is in Saudi Arabia, while realtime speech and AI processing transits global providers. We disclose that fully, because disclosing cross-border transfer is what the PDPL requires.",
     },
     {
       q: "Who can see my organisation's calls?",
@@ -306,7 +306,7 @@ export const clinicsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ بيانات مرضانا؟",
-      a: "التخزين الدائم في منطقة الخليج (الدوحة)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، وكل اطلاع يتسجل في سجل تدقيق. والمعالجة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، وكل اطلاع يتسجل في سجل تدقيق. والمعالجة في صفحة الأمان.",
     },
   ],
   en: [
@@ -324,7 +324,7 @@ export const clinicsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where is our patients' data stored?",
-      a: "Permanent storage is in the Gulf region (Doha), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Every access is written to an audit log. Processing is set out on the security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Every access is written to an audit log. Processing is set out on the security page.",
     },
   ],
 };
@@ -390,7 +390,7 @@ export const hotelsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ تسجيلات مكالمات نزلائنا؟",
-      a: "التخزين الدائم في منطقة الخليج (الدوحة)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
     },
     {
       q: "إذا انزعج النزيل، وش يسوي الوكيل؟",
@@ -416,7 +416,7 @@ export const hotelsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where are recordings of our guests' calls stored?",
-      a: "Permanent storage is in the Gulf region (Doha), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
     },
     {
       q: "What does the agent do with an upset guest?",
@@ -450,7 +450,7 @@ export const realEstateFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ بيانات مستفسرينا؟",
-      a: "التخزين الدائم في منطقة الخليج (الدوحة)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
     },
   ],
   en: [
@@ -476,7 +476,7 @@ export const realEstateFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where is our enquirers' data stored?",
-      a: "Permanent storage is in the Gulf region (Doha), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
     },
   ],
 };

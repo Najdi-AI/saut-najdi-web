@@ -12,7 +12,7 @@ import type { Locale } from "@/lib/i18n";
  *
  * Register (blueprint §3): natural spoken Saudi everywhere — يشتغل، وش، وين،
  * تنحفظ — because that is how the query is actually typed. The four legal /
- * security pages (security, privacy, terms, dpa) are the deliberate exception
+ * security pages (security, privacy, terms, dpa, data-deletion) are the deliberate exception
  * and stay precise فصحى.
  */
 export const meta: Record<
@@ -93,7 +93,7 @@ export const meta: Record<
     security: {
       title: "الأمان والبيانات والتوافق مع نظام PDPL السعودي",
       description:
-        "أين تُخزَّن بيانات مكالماتك وأين تُعالَج بالضبط: تخزين في منطقة الخليج (الدوحة)، إفصاح كامل عن أماكن المعالجة، واحتفاظ بالتسجيلات حسب الباقة والعقد.",
+        "أين تُخزَّن بيانات مكالماتك وأين تُعالَج بالضبط: تخزين داخل السعودية (الدمام)، إفصاح كامل عن أماكن المعالجة، واحتفاظ بالتسجيلات حسب الباقة والعقد.",
     },
     demo: {
       title: "احجز عرضاً تعريفياً مدته 30 دقيقة وعرض سعر",
@@ -146,6 +146,11 @@ export const meta: Record<
       title: "اتفاقية معالجة البيانات (DPA)",
       description:
         "ملخص اتفاقية معالجة البيانات بين صوت نجدي والمنشأة: الأدوار، والتزامات المعالجة، والمعالجون من الباطن، والتدابير التقنية والتنظيمية.",
+    },
+    "data-deletion": {
+      title: "تعليمات حذف البيانات",
+      description:
+        "كيف تطلب حذف بياناتك من صوت نجدي، ومنها محادثات واتساب وماسنجر وإنستغرام: ما الذي نحذفه، وطريقة الطلب، والتنفيذ خلال 30 يوماً.",
     },
   },
   en: {
@@ -216,7 +221,7 @@ export const meta: Record<
     security: {
       title: "Security, data residency and PDPL alignment",
       description:
-        "Where Saut Najdi stores and processes your data: Gulf-region storage (Doha), full processing disclosure, an append-only audit log, recording retention according to the plan and contract.",
+        "Where Saut Najdi stores and processes your data: In-Kingdom storage (Dammam), full processing disclosure, an append-only audit log, recording retention according to the plan and contract.",
     },
     demo: {
       title: "Book a 30-minute intro demo and get a quote",
@@ -272,6 +277,11 @@ export const meta: Record<
       title: "Data processing agreement (DPA)",
       description:
         "A summary of the DPA between Saut Najdi and your organisation: roles, processing commitments, sub-processors, and technical and organisational measures.",
+    },
+    "data-deletion": {
+      title: "Data deletion instructions",
+      description:
+        "How to ask Saut Najdi to delete your data, including WhatsApp, Messenger and Instagram conversations: what we delete, how to ask, and our 30-day timeframe.",
     },
   },
 };

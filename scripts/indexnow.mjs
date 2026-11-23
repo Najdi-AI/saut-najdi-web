@@ -42,6 +42,7 @@ const paths = [
   "privacy",
   "terms",
   "dpa",
+  "data-deletion",
 ];
 
 const argPaths = process.argv.slice(2);

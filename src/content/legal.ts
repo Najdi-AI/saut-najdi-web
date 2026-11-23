@@ -24,11 +24,11 @@ export interface LegalDoc {
   }[];
 }
 
-export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>> = {
+export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDeletion", LegalDoc>> = {
   ar: {
     privacy: {
       title: "سياسة الخصوصية",
-      updated: "آخر تحديث: 27 سبتمبر 2026",
+      updated: "آخر تحديث: 23 نوفمبر 2026",
       intro:
         "تُبيّن هذه السياسة كيف تجمع منصة صوت نجدي («المنصة») البيانات الشخصية وتعالجها وتخزنها، لزوّار هذا الموقع وللمنشآت المشتركة وعملائها المتصلين، بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL).",
       sections: [
@@ -38,7 +38,8 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "لزوّار الموقع: تُستخدم أداة قياس بلا ملفات تعريف ارتباط لإحصاءات مجمّعة عن الصفحات دون معرّفات شخصية، وأداة لإدارة وسوم القياس. الوسوم المفعّلة حالياً لا تنشئ ملف تعريف شخصي عنك؛ وإذا فُعّلت وسوم تتبّع تستخدم ملفات تعريف الارتباط، سنطلب موافقتك أولاً ونحدّث هذه السياسة.",
             "لحجوزات العرض التعريفي: عند حجزك عرضاً نجمع — عبر مزوّد خدمة الحجوزات — اسمك وبريدك وجوالك واسم منشأتك وقطاعها وحجم مكالماتك التقريبي، ورسالتك إن أضفتها، لغرض وحيد هو التواصل معك وتجهيز العرض.",
             "للنشرة البريدية: عند اشتراكك في نشرتنا نجمع بريدك الإلكتروني ولغتك المفضلة فقط، لغرض وحيد هو إرسال تحديثات صوت نجدي وأخبار الذكاء الاصطناعي. يُحفظ بريدك في مخزننا الخاص ولا يُشارك مع أي طرف ثالث، وتقدر تلغي الاشتراك في أي وقت بمراسلتنا على ai@sautnajdi.ai فنحذف بريدك نهائياً.",
-            "للمنشآت المشتركة وعملائها: تعالج المنصة محتوى المكالمات والمحادثات النصية (الصوت، والنص، والملخصات)، وبيانات العملاء التي تُدخلها المنشأة (الأسماء، أرقام التواصل، التفضيلات، الحجوزات)، وسجلات الاستخدام — لغرض تشغيل خدمة الرد الآلي والتصعيد البشري التي تعاقدت عليها المنشأة.",
+            "للمنشآت المشتركة وعملائها: تعالج المنصة محتوى المكالمات والمحادثات النصية (الصوت، والنص، والملخصات)، ومنها الرسائل التي يرسلها العملاء إلى المنشأة عبر واتساب وماسنجر فيسبوك وإنستغرام، وبيانات العملاء التي تُدخلها المنشأة (الأسماء، أرقام التواصل، التفضيلات، الحجوزات)، وسجلات الاستخدام — لغرض تشغيل خدمة الرد الآلي والتصعيد البشري التي تعاقدت عليها المنشأة.",
+            "لقنوات ميتا (واتساب، ماسنجر، إنستغرام): عندما تربط المنشأة رقم واتساب أو صفحة فيسبوك أو حساب إنستغرام بالمنصة، نستقبل الرسائل التي يرسلها عملاؤها هناك، مع المعرّف الذي تزودنا به ميتا للرد على كل عميل (معرّف خاص بالصفحة أو بحساب إنستغرام، أو رقم واتساب)، ورمز الوصول الذي تصدره ميتا لربط المنشأة. نستخدم ذلك فقط لعرض هذه المحادثات في صندوق المنشأة، والرد نيابةً عنها (بما في ذلك الرد الآلي إذا فعّلته)، وتحويل المحادثة إلى موظفيها. لا نستخدم بيانات ميتا للإعلانات، ولا نبيعها. ولطلب حذفها، راجع تعليمات حذف البيانات المرتبطة في قسم «حقوقك».",
           ],
         },
         {
@@ -55,6 +56,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "• خدمة التعرّف الضوئي على مستندات قاعدة المعرفة — عبر نقطة معالجة أوروبية.",
             "• مزوّد استضافة هذا الموقع وقياس زياراته (بلا ملفات تعريف ارتباط) — معالج خارج المملكة.",
             "• مزوّد خدمة حجز العرض التعريفي — معالج خارج المملكة.",
+            "• ميتا (واتساب وماسنجر وإنستغرام)، عندما تربط المنشأة هذه القنوات — تمر الرسائل وردودنا عبر منصة ميتا خارج المملكة.",
             "• نظام إدارة العلاقات الذي تصل إليه بيانات الحجوزات — يُدرَج ضمن القائمة فور اعتماده.",
             "قائمة المعالجين الفرعيين بأسمائهم وأماكن معالجتهم متاحة عند الطلب، وتُلحق باتفاقية معالجة البيانات عند التعاقد. ونُشعر المنشآت المشتركة قبل أي تغيير عليها. للطلب: ai@sautnajdi.ai.",
           ],
@@ -73,6 +75,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "لك — وفق نظام حماية البيانات الشخصية — حق العلم بمعالجة بياناتك، وطلب الاطلاع عليها، وتصحيحها، وطلب إتلافها ضمن الحدود النظامية. إذا كنت عميلاً لمنشأة مشتركة، تُوجَّه الطلبات إلى المنشأة بصفتها المتحكم بالبيانات، وتعينها المنصة على تنفيذها.",
             "للتواصل بشأن أي طلب: ai@sautnajdi.ai.",
           ],
+          links: [{ label: "تعليمات حذف البيانات", href: "/data-deletion" }],
         },
       ],
     },
@@ -147,11 +150,79 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
         },
       ],
     },
+    dataDeletion: {
+      title: "تعليمات حذف البيانات",
+      updated: "آخر تحديث: 23 نوفمبر 2026",
+      intro:
+        "توضّح هذه الصفحة كيف تطلب من صوت نجدي حذف البيانات التي نحتفظ بها عنك، ومنها بيانات المحادثات الواردة عبر واتساب وماسنجر فيسبوك وإنستغرام.",
+      sections: [
+        {
+          h: "1. لمن هذه الصفحة",
+          blocks: [
+            {
+              kind: "unordered",
+              items: [
+                "من راسل منشأة تستخدم صوت نجدي عبر واتساب أو ماسنجر أو إنستغرام.",
+                "المنشآت التي ربطت رقم واتساب أو صفحة فيسبوك أو حساب إنستغرام بصوت نجدي.",
+              ],
+            },
+          ],
+        },
+        {
+          h: "2. ما الذي نحذفه",
+          blocks: [
+            {
+              kind: "unordered",
+              items: [
+                "رسائلك وسجل محادثاتك المحفوظة لدينا في صندوق المنشأة على صوت نجدي، وما يرتبط بها من ملخصات وملاحظات.",
+                "المعرّف الذي نحفظه من ميتا لتوجيه رسائلك: المعرّف الخاص بالصفحة أو بحساب إنستغرام، أو رقم واتساب.",
+                "للمنشآت: رمز الوصول الذي أصدرته ميتا لربطها، والربط بين صفحتها أو حسابها وصوت نجدي.",
+              ],
+            },
+            {
+              kind: "paragraph",
+              text: "لا يشمل ذلك ما تحتفظ به ميتا أو المنشأة نفسها؛ فرسائلك تبقى في واتساب أو ماسنجر أو إنستغرام ولدى المنشأة وفق سياساتهما. وقد نحتفظ بما يُلزمنا النظام بحفظه، مثل سجلات الفوترة، ونُبلغك بذلك عند الرد على طلبك.",
+            },
+          ],
+        },
+        {
+          h: "3. كيف تطلب الحذف",
+          blocks: [
+            {
+              kind: "ordered",
+              items: [
+                "أرسل بريداً إلى ai@sautnajdi.ai بعنوان «طلب حذف بيانات».",
+                "اذكر فيه: المنشأة التي راسلتها، والقناة (واتساب أو ماسنجر أو إنستغرام)، والاسم أو اسم المستخدم الذي راسلت به أو رقم واتسابك، والتاريخ التقريبي للمحادثة.",
+                "قد نطلب منك ما يؤكد أن الطلب صادر منك قبل تنفيذه.",
+              ],
+            },
+            {
+              kind: "paragraph",
+              text: "ويمكنك أيضاً توجيه الطلب إلى المنشأة مباشرة؛ فهي المتحكم ببيانات عملائها، والمنصة تعينها على تنفيذه.",
+            },
+          ],
+        },
+        {
+          h: "4. المدة",
+          ps: [
+            "ننفّذ الحذف ونؤكده لك بالبريد الإلكتروني خلال 30 يوماً من استلام طلب مستوفٍ.",
+          ],
+        },
+        {
+          h: "5. للمنشآت: فصل القناة",
+          ps: [
+            "فصل قناة ماسنجر أو إنستغرام من لوحة تحكم صوت نجدي (الإعدادات ← القنوات ← افصل) يوقف وصول الرسائل الجديدة إلينا، ويطلب من ميتا إلغاء اشتراك تطبيقنا في الصفحة أو الحساب، ويحذف رمز الوصول الذي حفظناه. ولحذف سجل المحادثات أيضاً، راسلنا كما هو موضّح أعلاه.",
+            "ويمكنك كذلك إزالة صلاحيات صوت نجدي من إعدادات حسابك في فيسبوك أو إنستغرام.",
+          ],
+          links: [{ label: "سياسة الخصوصية", href: "/privacy" }],
+        },
+      ],
+    },
   },
   en: {
     privacy: {
       title: "Privacy Policy",
-      updated: "Last updated: 27 September 2026",
+      updated: "Last updated: 23 November 2026",
       intro:
         "This policy explains how the Saut Najdi platform (“the platform”) collects, processes and stores personal data — for visitors of this website, for subscribed businesses, and for their calling customers — in line with Saudi Arabia's Personal Data Protection Law (PDPL).",
       sections: [
@@ -161,7 +232,8 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "Website visitors: a cookieless measurement tool provides aggregate page statistics without personal identifiers, and a tag manager is used to manage measurement tags. The tags active today do not build a personal profile of you; if tracking tags that rely on cookies are enabled, we will ask for your consent first and update this policy.",
             "Demo bookings: when you book a demo we collect — through our scheduling provider — your name, email, mobile number, business name, sector, approximate call volume, and any message you include, for the sole purpose of contacting you and preparing the demo.",
             "Newsletter: when you subscribe to our newsletter we collect only your email address and preferred language, for the sole purpose of sending Saut Najdi updates and AI news. Your email is held in our own private store, is not shared with any third party, and you can unsubscribe at any time by emailing ai@sautnajdi.ai — we then delete it permanently.",
-            "Subscribed businesses and their customers: the platform processes call and text-conversation content (audio, transcripts, summaries), the customer records a business enters (names, contact numbers, preferences, bookings), and usage logs — to operate the AI answering and human-handoff service the business contracted for.",
+            "Subscribed businesses and their customers: the platform processes call and text-conversation content (audio, transcripts, summaries), including the messages customers send the business on WhatsApp, Facebook Messenger and Instagram, the customer records a business enters (names, contact numbers, preferences, bookings), and usage logs — to operate the AI answering and human-handoff service the business contracted for.",
+            "Meta channels (WhatsApp, Messenger, Instagram): when a business connects its WhatsApp number, Facebook Page or Instagram account to the platform, we receive the messages its customers send there, the identifier Meta gives us to reply to each customer (a Page-scoped or Instagram-scoped ID, or a WhatsApp number), and the access token Meta issues for the business's connection. We use them only to show these conversations in the business's inbox, reply on its behalf (including AI replies when the business turns them on), and hand a conversation to its staff. We do not use Meta data for advertising and we do not sell it. To ask for its deletion, see the data deletion instructions linked under “Your rights”.",
           ],
         },
         {
@@ -178,6 +250,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "• The OCR service for knowledge-base documents — via a European processing endpoint.",
             "• Our website hosting and cookieless analytics provider — a processor outside Saudi Arabia.",
             "• Our demo scheduling provider — a processor outside Saudi Arabia.",
+            "• Meta (WhatsApp, Messenger and Instagram), when a business connects those channels — messages and our replies pass through Meta's platform, outside Saudi Arabia.",
             "• The CRM system receiving booking data — added to the list once selected.",
             "The sub-processor list, with names and processing locations, is available on request and is attached to the data processing agreement on contracting. Subscribing businesses are notified before any change to it. To request it: ai@sautnajdi.ai.",
           ],
@@ -196,6 +269,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "Under the PDPL you have the right to know your data is processed, to access it, to correct it, and to request its destruction within the law's limits. If you are a customer of a subscribed business, requests go to that business as the data controller, and the platform assists in fulfilling them.",
             "For any request: ai@sautnajdi.ai.",
           ],
+          links: [{ label: "Data deletion instructions", href: "/en/data-deletion" }],
         },
       ],
     },
@@ -267,6 +341,74 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa", LegalDoc>
             "• Notification of any personal-data incident within statutory timelines.",
             "• Assistance with data-subject requests (access, correction, destruction).",
           ],
+        },
+      ],
+    },
+    dataDeletion: {
+      title: "Data Deletion Instructions",
+      updated: "Last updated: 23 November 2026",
+      intro:
+        "This page explains how to ask Saut Najdi to delete the data we hold about you, including conversation data received through WhatsApp, Facebook Messenger and Instagram.",
+      sections: [
+        {
+          h: "1. Who this page is for",
+          blocks: [
+            {
+              kind: "unordered",
+              items: [
+                "Anyone who messaged a business that uses Saut Najdi on WhatsApp, Messenger or Instagram.",
+                "Businesses that connected a WhatsApp number, Facebook Page or Instagram account to Saut Najdi.",
+              ],
+            },
+          ],
+        },
+        {
+          h: "2. What we delete",
+          blocks: [
+            {
+              kind: "unordered",
+              items: [
+                "Your messages and the conversation history we hold for you in the business's Saut Najdi inbox, with the summaries and notes linked to it.",
+                "The identifier we keep from Meta to route your messages: the Page-scoped or Instagram-scoped ID, or your WhatsApp number.",
+                "For businesses: the access token Meta issued for the connection, and the link between your Page or account and Saut Najdi.",
+              ],
+            },
+            {
+              kind: "paragraph",
+              text: "This does not delete what Meta or the business itself holds: your messages stay in WhatsApp, Messenger or Instagram and with the business, under their own policies. We may keep what the law requires us to keep, such as billing records, and we will tell you if so when we reply to your request.",
+            },
+          ],
+        },
+        {
+          h: "3. How to ask",
+          blocks: [
+            {
+              kind: "ordered",
+              items: [
+                "Email ai@sautnajdi.ai with the subject “Data deletion request”.",
+                "Include the business you messaged, the channel (WhatsApp, Messenger or Instagram), the name or username you messaged from or your WhatsApp number, and the approximate date of the conversation.",
+                "We may ask you to confirm the request comes from you before we act on it.",
+              ],
+            },
+            {
+              kind: "paragraph",
+              text: "You can also send the request to the business directly: it controls its customers' data, and the platform helps it carry the request out.",
+            },
+          ],
+        },
+        {
+          h: "4. Timeframe",
+          ps: [
+            "We complete the deletion, and confirm it to you by email, within 30 days of receiving a complete request.",
+          ],
+        },
+        {
+          h: "5. For businesses: disconnecting a channel",
+          ps: [
+            "Disconnecting a Messenger or Instagram channel in the Saut Najdi dashboard (Settings → Channels → Disconnect) stops new messages from reaching us, asks Meta to unsubscribe our app from the Page or account, and deletes the access token we stored. To have the conversation history deleted as well, email us as described above.",
+            "You can also remove Saut Najdi's access in your Facebook or Instagram account settings.",
+          ],
+          links: [{ label: "Privacy policy", href: "/en/privacy" }],
         },
       ],
     },

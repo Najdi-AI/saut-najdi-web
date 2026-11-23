@@ -28,10 +28,11 @@ const paths = [
   "privacy",
   "terms",
   "dpa",
+  "data-deletion",
 ];
 
 const keyOf = (p: string) => (p === "" ? "home" : p);
-const LEGAL = new Set(["privacy", "terms", "dpa", "refund-policy"]);
+const LEGAL = new Set(["privacy", "terms", "dpa", "refund-policy", "data-deletion"]);
 const OFTEN = new Set(["", "faq", "demo", "pricing"]);
 
 function freq(p: string): "weekly" | "monthly" | "yearly" {

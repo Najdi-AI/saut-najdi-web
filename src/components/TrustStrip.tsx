@@ -12,14 +12,14 @@ const items: Record<
 > = {
   ar: [
     { label: "مصمّم بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL)", href: "security", icon: "shield" },
-    { label: "تخزين في منطقة الخليج — بإفصاح كامل عن أماكن المعالجة", href: "security", icon: "database" },
+    { label: "تخزين داخل السعودية — بإفصاح كامل عن أماكن المعالجة", href: "security", icon: "database" },
     { label: "سجل تدقيق غير قابل للتعديل", href: null, icon: "lock" },
     { label: "تصعيد فوري لموظف بشري", href: "product/human-handoff", icon: "people" },
     { label: "لهجات سعودية أصيلة", href: null, icon: "wave" },
   ],
   en: [
     { label: "Designed to comply with the Saudi PDPL", href: "security", icon: "shield" },
-    { label: "Gulf-region storage, processing fully disclosed", href: "security", icon: "database" },
+    { label: "In-Kingdom storage, processing fully disclosed", href: "security", icon: "database" },
     { label: "Append-only audit log", href: null, icon: "lock" },
     { label: "Instant escalation to a human", href: "product/human-handoff", icon: "people" },
     { label: "Authentic Saudi dialects", href: null, icon: "wave" },

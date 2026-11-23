@@ -23,22 +23,22 @@ export const updated: Record<string, string> = {
   "product/human-handoff": "2026-08-06",
   // Wave 2 — first publication date of the nine pages in spec P2-22.
   "product/voice-agent": "2026-08-09",
-  "product/knowledge-base": "2026-08-09",
+  "product/knowledge-base": "2026-11-23",
   "product/dashboard": "2026-08-09",
   "product/agent-builder": "2026-08-09",
   // 2026-08-11 vendor-name scrub: these three carry the processor-category
   // phrasing that replaced named platforms. Restaurants and Retail were
   // edited the same day but only for the dark theme and tap-target fixes —
   // styling is explicitly not a content change, so their dates stand.
-  "solutions/clinics": "2026-08-11",
+  "solutions/clinics": "2026-11-23",
   "solutions/restaurants": "2026-08-09",
-  "solutions/hotels": "2026-08-11",
-  "solutions/real-estate": "2026-08-11",
+  "solutions/hotels": "2026-11-23",
+  "solutions/real-estate": "2026-11-23",
   "solutions/retail": "2026-08-09",
   // 2026-08-10 vendor-name scrub across legal.ts, faq.ts and SecurityPage —
   // named platforms became processor categories plus list-on-request, which
   // rewrote visible disclosure copy on every one of these.
-  security: "2026-08-10",
+  security: "2026-11-23",
   // 2026-08-11: /demo was rebuilt around the three-panel BookingDesk, whose
   // panel copy is ours rather than Cal's.
   demo: "2026-08-11",
@@ -51,12 +51,12 @@ export const updated: Record<string, string> = {
   // The blog INDEX only. Individual posts date themselves from their own
   // `date` field in content/blog.ts — see the note in app/sitemap.ts.
   blog: "2026-08-16",
-  faq: "2026-10-13",
+  faq: "2026-11-23",
   pricing: "2026-11-18",
   "refund-policy": "2026-10-13",
   privacy: "2026-11-23",
   terms: "2026-09-27",
-  dpa: "2026-08-10",
+  dpa: "2026-11-23",
   "data-deletion": "2026-11-23",
 };
 

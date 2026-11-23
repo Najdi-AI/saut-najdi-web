@@ -45,15 +45,17 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "2. أين تُخزَّن البيانات",
           ps: [
-            "التخزين الدائم لبيانات المنصة يتم في منطقة الخليج (الدوحة) لدى مزوّد سحابي عالمي، عبر شبكة خاصة، مع نسخ احتياطية واستعادة لنقطة زمنية محددة.",
+            "التخزين الدائم لبيانات المنصة يتم داخل المملكة العربية السعودية (منطقة الدمام) لدى مزوّد سحابي عالمي، عبر شبكة خاصة، مع نسخ احتياطية واستعادة لنقطة زمنية محددة. ويشمل ذلك تسجيلات المكالمات، والملفات المرفوعة، والنسخ الاحتياطية، وفهرس البحث في قواعد المعرفة.",
           ],
         },
         {
           h: "3. المعالجون ونقل البيانات عبر الحدود",
           ps: [
             "التزاماً بمتطلبات الإفصاح عن نقل البيانات عبر الحدود في النظام، نُبيّن فئات المعالجين وأماكن معالجتهم:",
-            "• مزوّدو المعالجة اللحظية للصوت والذكاء الاصطناعي (تحويل الكلام إلى نص، وفهم اللغة، وتوليد الصوت) — عبر نقاط معالجة عالمية.",
-            "• خدمة التعرّف الضوئي على مستندات قاعدة المعرفة — عبر نقطة معالجة أوروبية.",
+            "• تحويل كلام المكالمات إلى نص: خدمة التعرّف على الكلام من Google (Chirp) — عبر نقطة معالجتها الأوروبية.",
+            "• فهم اللغة وردود الذكاء الاصطناعي: نماذج Gemini من Google عبر نقاطها العالمية، ونماذج Anthropic أو xAI إذا وُجِّه وكيل المنشأة لاستخدامها.",
+            "• توليد الصوت في المكالمات: ElevenLabs، وCartesia لبعض الأصوات — معالجة خارج المملكة.",
+            "• التعرّف الضوئي على مستندات قاعدة المعرفة: Google Document AI — عبر نقطة معالجتها الأوروبية.",
             "• مزوّد استضافة هذا الموقع وقياس زياراته (بلا ملفات تعريف ارتباط) — معالج خارج المملكة.",
             "• مزوّد خدمة حجز العرض التعريفي — معالج خارج المملكة.",
             "• ميتا (واتساب وماسنجر وإنستغرام)، عندما تربط المنشأة هذه القنوات — تمر الرسائل وردودنا عبر منصة ميتا خارج المملكة.",
@@ -141,7 +143,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "التزامات المعالجة",
           ps: [
             "• المعالجة لأغراض تشغيل الخدمة حصراً، ووفق تعليمات المنشأة.",
-            "• التخزين الدائم في منطقة الخليج (الدوحة)، مع الإفصاح الكامل عن المعالجين الفرعيين وأماكنهم في قائمة تُسلَّم عند الطلب وتُلحق بالاتفاقية، وإشعار المنشأة قبل أي تغيير فيهم.",
+            "• التخزين الدائم داخل المملكة العربية السعودية (الدمام)، مع الإفصاح الكامل عن المعالجين الفرعيين وأماكنهم في قائمة تُسلَّم عند الطلب وتُلحق بالاتفاقية، وإشعار المنشأة قبل أي تغيير فيهم.",
             "• تدابير تقنية وتنظيمية: عزل بيانات كل منشأة على مستوى قاعدة البيانات، وأدوار وصلاحيات، وسجل تدقيق غير قابل للتعديل، وروابط وصول موقعة قصيرة الصلاحية.",
             "• مدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، مع حذفها تلقائياً عند انتهاء المدة المتفق عليها، وتنفيذ تعليمات المنشأة في بياناتها عند انتهاء الاشتراك.",
             "• الإشعار بأي حادثة تمس البيانات الشخصية وفق المدد النظامية.",
@@ -239,15 +241,17 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "2. Where data is stored",
           ps: [
-            "Permanent platform storage is in the Gulf region (Doha) with a major global cloud provider, over private networking, with backups and point-in-time restore.",
+            "Permanent platform storage is inside Saudi Arabia (the Dammam region) with a major global cloud provider, over private networking, with backups and point-in-time restore. This includes call recordings, uploaded files, backups, and the search index of knowledge bases.",
           ],
         },
         {
           h: "3. Processors and cross-border transfers",
           ps: [
             "In line with the PDPL's cross-border transfer disclosure requirements, these are the categories of processor your data transits and where they process it:",
-            "• Realtime speech and AI providers (speech-to-text, language understanding, voice generation) — via global processing endpoints.",
-            "• The OCR service for knowledge-base documents — via a European processing endpoint.",
+            "• Speech-to-text for calls: Google's speech recognition (Chirp) — via its European processing endpoint.",
+            "• Language understanding and AI replies: Google's Gemini models via Google's global endpoints, and Anthropic or xAI models where a business's agent is routed to them.",
+            "• Voice generation for calls: ElevenLabs, and Cartesia for some voices — processed outside Saudi Arabia.",
+            "• OCR of knowledge-base documents: Google Document AI — via its European processing endpoint.",
             "• Our website hosting and cookieless analytics provider — a processor outside Saudi Arabia.",
             "• Our demo scheduling provider — a processor outside Saudi Arabia.",
             "• Meta (WhatsApp, Messenger and Instagram), when a business connects those channels — messages and our replies pass through Meta's platform, outside Saudi Arabia.",
@@ -335,7 +339,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "Processing commitments",
           ps: [
             "• Processing strictly to operate the service, per the business's instructions.",
-            "• Permanent storage in the Gulf region (Doha), with full disclosure of sub-processors and their locations in a list provided on request and attached to this agreement, and notice before any change to them.",
+            "• Permanent storage inside Saudi Arabia (Dammam), with full disclosure of sub-processors and their locations in a list provided on request and attached to this agreement, and notice before any change to them.",
             "• Technical and organisational measures: tenant isolation enforced at the database level, roles and permissions, an append-only audit log, and short-lived signed access links.",
             "• Recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise; automatic deletion at the end of the agreed period, and execution of the business's instructions for its data at termination.",
             "• Notification of any personal-data incident within statutory timelines.",

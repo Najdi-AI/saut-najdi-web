@@ -93,7 +93,7 @@ export const meta: Record<
     security: {
       title: "الأمان والبيانات والتوافق مع نظام PDPL السعودي",
       description:
-        "أين تُخزَّن بيانات مكالماتك وأين تُعالَج بالضبط: تخزين في منطقة الخليج (الدوحة)، إفصاح كامل عن أماكن المعالجة، واحتفاظ بالتسجيلات حسب الباقة والعقد.",
+        "أين تُخزَّن بيانات مكالماتك وأين تُعالَج بالضبط: تخزين داخل السعودية (الدمام)، إفصاح كامل عن أماكن المعالجة، واحتفاظ بالتسجيلات حسب الباقة والعقد.",
     },
     demo: {
       title: "احجز عرضاً تعريفياً مدته 30 دقيقة وعرض سعر",
@@ -221,7 +221,7 @@ export const meta: Record<
     security: {
       title: "Security, data residency and PDPL alignment",
       description:
-        "Where Saut Najdi stores and processes your data: Gulf-region storage (Doha), full processing disclosure, an append-only audit log, recording retention according to the plan and contract.",
+        "Where Saut Najdi stores and processes your data: In-Kingdom storage (Dammam), full processing disclosure, an append-only audit log, recording retention according to the plan and contract.",
     },
     demo: {
       title: "Book a 30-minute intro demo and get a quote",

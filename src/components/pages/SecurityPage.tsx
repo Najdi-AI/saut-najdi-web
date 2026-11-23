@@ -43,7 +43,7 @@ const t = {
       },
       {
         title: "أين تُخزَّن بياناتك؟",
-        body: "التخزين الدائم على قاعدة بيانات PostgreSQL مُدارة في منطقة الخليج (الدوحة)، عبر شبكة خاصة فقط، مع نسخ احتياطية واستعادة لنقطة زمنية محددة.",
+        body: "التخزين الدائم على قاعدة بيانات PostgreSQL مُدارة داخل السعودية (الدمام)، عبر شبكة خاصة فقط، مع نسخ احتياطية واستعادة لنقطة زمنية محددة.",
         link: null,
       },
       {
@@ -53,7 +53,7 @@ const t = {
       },
       {
         title: "هل تُخزَّن بيانات العملاء وتُعالَج داخل السعودية؟",
-        body: "لا نقول إن كل شيء داخل السعودية، لأن ذلك غير دقيق اليوم. التخزين الدائم في منطقة الخليج (الدوحة)، بينما تمر المعالجة اللحظية للصوت والذكاء الاصطناعي عبر مزوّدين عالميين، وتمر معالجة مستندات قاعدة المعرفة (التعرّف الضوئي) عبر نقطة معالجة أوروبية. والإفصاح عن النقل عبر الحدود هو ما يتطلبه النظام.",
+        body: "لا نقول إن كل شيء داخل السعودية، لأن ذلك غير دقيق اليوم. التخزين الدائم داخل السعودية (الدمام)، بينما تمر المعالجة اللحظية للصوت والذكاء الاصطناعي عبر مزوّدين عالميين، وتمر معالجة مستندات قاعدة المعرفة (التعرّف الضوئي) عبر نقطة معالجة أوروبية. والإفصاح عن النقل عبر الحدود هو ما يتطلبه النظام.",
         link: null,
       },
       {
@@ -90,7 +90,7 @@ const t = {
       },
       {
         title: "Where is your data stored?",
-        body: "Permanent storage runs on managed PostgreSQL in the Gulf region (Doha), reachable over private IP only, with backups and point-in-time restore.",
+        body: "Permanent storage runs on managed PostgreSQL in Saudi Arabia (Dammam), reachable over private IP only, with backups and point-in-time restore.",
         link: null,
       },
       {
@@ -100,7 +100,7 @@ const t = {
       },
       {
         title: "Is customer data stored and processed inside Saudi Arabia?",
-        body: "We do not claim everything sits inside Saudi Arabia, because that is not accurate today. Permanent storage is in the Gulf region (Doha), while realtime speech and AI processing transits global providers, and knowledge-base document processing (OCR) runs on a European endpoint. Disclosing cross-border transfer is what the law requires.",
+        body: "We do not claim everything sits inside Saudi Arabia, because that is not accurate today. Permanent storage is in Saudi Arabia (Dammam), while realtime speech and AI processing transits global providers, and knowledge-base document processing (OCR) runs on a European endpoint. Disclosing cross-border transfer is what the law requires.",
         link: null,
       },
       {

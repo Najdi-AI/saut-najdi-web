@@ -52,13 +52,14 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "3. المعالجون ونقل البيانات عبر الحدود",
           ps: [
             "التزاماً بمتطلبات الإفصاح عن نقل البيانات عبر الحدود في النظام، نُبيّن فئات المعالجين وأماكن معالجتهم:",
-            "• تحويل كلام المكالمات إلى نص: خدمة التعرّف على الكلام من Google (Chirp) — عبر نقطة معالجتها الأوروبية.",
-            "• فهم اللغة وردود الذكاء الاصطناعي: نماذج Gemini من Google عبر نقاطها العالمية، ونماذج Anthropic أو xAI إذا وُجِّه وكيل المنشأة لاستخدامها.",
-            "• توليد الصوت في المكالمات: ElevenLabs، وCartesia لبعض الأصوات — معالجة خارج المملكة.",
+            "• تحويل كلام المكالمات إلى نص: خدمة التعرّف على الكلام من Google (Chirp) عبر نقطة معالجتها الأوروبية، وDeepgram بديلاً احتياطياً عند تعذّرها — معالجة خارج المملكة.",
+            "• فهم اللغة وردود الذكاء الاصطناعي وتفريغ الرسائل الصوتية: نماذج Gemini من Google عبر نقاطها العالمية، ونماذج Claude من Anthropic بديلاً احتياطياً تلقائياً عند تعذّر Gemini.",
+            "• توليد الصوت واستنساخه: ElevenLabs، وCartesia لبعض الأصوات وبديلاً احتياطياً عند تعذّر ElevenLabs — معالجة خارج المملكة.",
             "• التعرّف الضوئي على مستندات قاعدة المعرفة: Google Document AI — عبر نقطة معالجتها الأوروبية.",
             "• مزوّد استضافة هذا الموقع وقياس زياراته (بلا ملفات تعريف ارتباط) — معالج خارج المملكة.",
             "• مزوّد خدمة حجز العرض التعريفي — معالج خارج المملكة.",
             "• ميتا (واتساب وماسنجر وإنستغرام)، عندما تربط المنشأة هذه القنوات — تمر الرسائل وردودنا عبر منصة ميتا خارج المملكة.",
+            "• تيليجرام، عندما تربط المنشأة هذه القناة — تمر الرسائل وردودنا عبر منصة تيليجرام خارج المملكة.",
             "• نظام إدارة العلاقات الذي تصل إليه بيانات الحجوزات — يُدرَج ضمن القائمة فور اعتماده.",
             "قائمة المعالجين الفرعيين بأسمائهم وأماكن معالجتهم متاحة عند الطلب، وتُلحق باتفاقية معالجة البيانات عند التعاقد. ونُشعر المنشآت المشتركة قبل أي تغيير عليها. للطلب: ai@sautnajdi.ai.",
           ],
@@ -129,7 +130,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
     },
     dpa: {
       title: "اتفاقية معالجة البيانات — ملخص",
-      updated: "آخر تحديث: 27 سبتمبر 2026",
+      updated: "آخر تحديث: 23 نوفمبر 2026",
       intro:
         "هذا ملخص عام لاتفاقية معالجة البيانات (DPA) التي توقعها المنشآت المشتركة ضمن التعاقد. النسخة الكاملة الموقعة هي المرجع الملزم — اطلبها عبر ai@sautnajdi.ai.",
       sections: [
@@ -183,7 +184,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
             },
             {
               kind: "paragraph",
-              text: "لا يشمل ذلك ما تحتفظ به ميتا أو المنشأة نفسها؛ فرسائلك تبقى في واتساب أو ماسنجر أو إنستغرام ولدى المنشأة وفق سياساتهما. وقد نحتفظ بما يُلزمنا النظام بحفظه، مثل سجلات الفوترة، ونُبلغك بذلك عند الرد على طلبك.",
+              text: "لا يشمل ذلك ما تحتفظ به ميتا أو المنشأة نفسها؛ فرسائلك تبقى في واتساب أو ماسنجر أو إنستغرام ولدى المنشأة وفق سياساتهما. وقد نحتفظ بما يُلزمنا النظام أو يُلزم المنشأة بحفظه، مثل سجلات الفوترة، ونُبلغك بذلك عند الرد على طلبك.",
             },
           ],
         },
@@ -207,13 +208,13 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "4. المدة",
           ps: [
-            "ننفّذ الحذف ونؤكده لك بالبريد الإلكتروني خلال 30 يوماً من استلام طلب مستوفٍ.",
+            "ننفّذ الحذف بالتنسيق مع المنشأة التي تخصّها المحادثة، ونؤكده لك بالبريد الإلكتروني خلال 30 يوماً من استلام طلب مستوفٍ.",
           ],
         },
         {
           h: "5. للمنشآت: فصل القناة",
           ps: [
-            "فصل قناة ماسنجر أو إنستغرام من لوحة تحكم صوت نجدي (الإعدادات ← القنوات ← افصل) يوقف وصول الرسائل الجديدة إلينا، ويطلب من ميتا إلغاء اشتراك تطبيقنا في الصفحة أو الحساب، ويحذف رمز الوصول الذي حفظناه. ولحذف سجل المحادثات أيضاً، راسلنا كما هو موضّح أعلاه.",
+            "فصل قناة ماسنجر أو إنستغرام من لوحة تحكم صوت نجدي (الإعدادات ← القنوات ← ماسنجر أو إنستغرام ← افصل) يوقف وصول الرسائل الجديدة إلينا، ويطلب من ميتا إلغاء اشتراك تطبيقنا في الصفحة أو الحساب، ويحذف رمز الوصول الذي حفظناه. ولحذف سجل المحادثات أيضاً، راسلنا كما هو موضّح أعلاه.",
             "ويمكنك كذلك إزالة صلاحيات صوت نجدي من إعدادات حسابك في فيسبوك أو إنستغرام.",
           ],
           links: [{ label: "سياسة الخصوصية", href: "/privacy" }],
@@ -248,13 +249,14 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "3. Processors and cross-border transfers",
           ps: [
             "In line with the PDPL's cross-border transfer disclosure requirements, these are the categories of processor your data transits and where they process it:",
-            "• Speech-to-text for calls: Google's speech recognition (Chirp) — via its European processing endpoint.",
-            "• Language understanding and AI replies: Google's Gemini models via Google's global endpoints, and Anthropic or xAI models where a business's agent is routed to them.",
-            "• Voice generation for calls: ElevenLabs, and Cartesia for some voices — processed outside Saudi Arabia.",
+            "• Speech-to-text for calls: Google's speech recognition (Chirp) via its European processing endpoint, with Deepgram as a backup when Chirp is unavailable — processed outside Saudi Arabia.",
+            "• Language understanding, AI replies and voice-note transcription: Google's Gemini models via Google's global endpoints, with Anthropic's Claude models as an automatic backup when Gemini fails.",
+            "• Voice generation and voice cloning: ElevenLabs, and Cartesia for some voices and as a backup when ElevenLabs is unavailable — processed outside Saudi Arabia.",
             "• OCR of knowledge-base documents: Google Document AI — via its European processing endpoint.",
             "• Our website hosting and cookieless analytics provider — a processor outside Saudi Arabia.",
             "• Our demo scheduling provider — a processor outside Saudi Arabia.",
             "• Meta (WhatsApp, Messenger and Instagram), when a business connects those channels — messages and our replies pass through Meta's platform, outside Saudi Arabia.",
+            "• Telegram, when a business connects it — messages and our replies pass through Telegram's platform, outside Saudi Arabia.",
             "• The CRM system receiving booking data — added to the list once selected.",
             "The sub-processor list, with names and processing locations, is available on request and is attached to the data processing agreement on contracting. Subscribing businesses are notified before any change to it. To request it: ai@sautnajdi.ai.",
           ],
@@ -325,7 +327,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
     },
     dpa: {
       title: "Data Processing Agreement — Summary",
-      updated: "Last updated: 27 September 2026",
+      updated: "Last updated: 23 November 2026",
       intro:
         "This is a public summary of the Data Processing Agreement (DPA) subscribed businesses sign as part of contracting. The signed full version is the binding reference — request it at ai@sautnajdi.ai.",
       sections: [
@@ -379,7 +381,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
             },
             {
               kind: "paragraph",
-              text: "This does not delete what Meta or the business itself holds: your messages stay in WhatsApp, Messenger or Instagram and with the business, under their own policies. We may keep what the law requires us to keep, such as billing records, and we will tell you if so when we reply to your request.",
+              text: "This does not delete what Meta or the business itself holds: your messages stay in WhatsApp, Messenger or Instagram and with the business, under their own policies. We may keep what the law requires us or the business to keep, such as billing records, and we will tell you if so when we reply to your request.",
             },
           ],
         },
@@ -403,13 +405,13 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "4. Timeframe",
           ps: [
-            "We complete the deletion, and confirm it to you by email, within 30 days of receiving a complete request.",
+            "We complete the deletion in coordination with the business the conversation belongs to, and confirm it to you by email, within 30 days of receiving a complete request.",
           ],
         },
         {
           h: "5. For businesses: disconnecting a channel",
           ps: [
-            "Disconnecting a Messenger or Instagram channel in the Saut Najdi dashboard (Settings → Channels → Disconnect) stops new messages from reaching us, asks Meta to unsubscribe our app from the Page or account, and deletes the access token we stored. To have the conversation history deleted as well, email us as described above.",
+            "Disconnecting a Messenger or Instagram channel in the Saut Najdi dashboard (Settings → Channels → Messenger or Instagram → Disconnect) stops new messages from reaching us, asks Meta to unsubscribe our app from the Page or account, and deletes the access token we stored. To have the conversation history deleted as well, email us as described above.",
             "You can also remove Saut Najdi's access in your Facebook or Instagram account settings.",
           ],
           links: [{ label: "Privacy policy", href: "/en/privacy" }],

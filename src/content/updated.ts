@@ -19,22 +19,22 @@ export const updated: Record<string, string> = {
   // Every other page was restyled only (its text is identical), so its date
   // stands.
   home: "2026-11-18",
-  "how-it-works": "2026-11-18",
-  "product/human-handoff": "2026-08-06",
+  "how-it-works": "2026-11-23",
+  "product/human-handoff": "2026-11-23",
   // Wave 2 — first publication date of the nine pages in spec P2-22.
-  "product/voice-agent": "2026-08-09",
+  "product/voice-agent": "2026-11-23",
   "product/knowledge-base": "2026-11-23",
-  "product/dashboard": "2026-08-09",
+  "product/dashboard": "2026-11-23",
   "product/agent-builder": "2026-08-09",
   // 2026-08-11 vendor-name scrub: these three carry the processor-category
   // phrasing that replaced named platforms. Restaurants and Retail were
   // edited the same day but only for the dark theme and tap-target fixes —
   // styling is explicitly not a content change, so their dates stand.
   "solutions/clinics": "2026-11-23",
-  "solutions/restaurants": "2026-08-09",
+  "solutions/restaurants": "2026-11-23",
   "solutions/hotels": "2026-11-23",
   "solutions/real-estate": "2026-11-23",
-  "solutions/retail": "2026-08-09",
+  "solutions/retail": "2026-11-23",
   // 2026-08-10 vendor-name scrub across legal.ts, faq.ts and SecurityPage —
   // named platforms became processor categories plus list-on-request, which
   // rewrote visible disclosure copy on every one of these.

@@ -162,7 +162,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
     )}&body=${encodeURIComponent(body)}`;
   };
 
-  // Square, as NewsletterSignup's field: white on the panel, a muted-ink edge (5.57:1 on Silver Gray), and the
+  // Square: white on the panel, a muted-ink edge (5.57:1 on Silver Gray), and the
   // site's focus outline (the old border-only focus hid the outline).
   const field =
     "w-full rounded-none border border-muted-foreground bg-white px-4 py-3 text-body-lg text-ink placeholder:text-muted-foreground";

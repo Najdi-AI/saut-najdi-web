@@ -8,9 +8,10 @@
  * blocks below; there is no tailwind.config.ts any more.
  *
  * The dark variant applies to anything inside an element carrying
- * `data-theme="dark"`. Only the admin console sets it now (ThemeScript and
- * its toggle); the public site is light only, and its dark bands are
- * section-scoped styles on the rebrand tokens, never this attribute.
+ * `data-theme="dark"`. Nothing sets it now (its only setter, the admin
+ * console, was removed 2026-11-25); the public site is light only, and its
+ * dark bands are section-scoped styles on the rebrand tokens, never this
+ * attribute.
  */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
@@ -366,9 +367,9 @@
 
 /* ============================================================
    DARK THEME
-   Set on <html> by ThemeScript/ThemeToggle, which only the admin console
-   renders now. Everything below is a redefinition of variables that
-   already existed.
+   Unused since the admin console (the only page that set it on <html>)
+   was removed 2026-11-25. Everything below is a redefinition of variables
+   that already existed.
    ============================================================ */
 [data-theme="dark"] {
   /* Semantic roles. `navy` LIFTS instead of inverting: the bands built on

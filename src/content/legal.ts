@@ -28,7 +28,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
   ar: {
     privacy: {
       title: "سياسة الخصوصية",
-      updated: "آخر تحديث: 23 نوفمبر 2026",
+      updated: "آخر تحديث: 25 نوفمبر 2026",
       intro:
         "تُبيّن هذه السياسة كيف تجمع منصة صوت نجدي («المنصة») البيانات الشخصية وتعالجها وتخزنها، لزوّار هذا الموقع وللمنشآت المشتركة وعملائها المتصلين، بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL).",
       sections: [
@@ -37,7 +37,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           ps: [
             "لزوّار الموقع: تُستخدم أداة قياس بلا ملفات تعريف ارتباط لإحصاءات مجمّعة عن الصفحات دون معرّفات شخصية، وأداة لإدارة وسوم القياس. الوسوم المفعّلة حالياً لا تنشئ ملف تعريف شخصي عنك؛ وإذا فُعّلت وسوم تتبّع تستخدم ملفات تعريف الارتباط، سنطلب موافقتك أولاً ونحدّث هذه السياسة.",
             "لحجوزات العرض التعريفي: عند حجزك عرضاً نجمع — عبر مزوّد خدمة الحجوزات — اسمك وبريدك وجوالك واسم منشأتك وقطاعها وحجم مكالماتك التقريبي، ورسالتك إن أضفتها، لغرض وحيد هو التواصل معك وتجهيز العرض.",
-            "للنشرة البريدية: عند اشتراكك في نشرتنا نجمع بريدك الإلكتروني ولغتك المفضلة فقط، لغرض وحيد هو إرسال تحديثات صوت نجدي وأخبار الذكاء الاصطناعي. يُحفظ بريدك في مخزننا الخاص ولا يُشارك مع أي طرف ثالث، وتقدر تلغي الاشتراك في أي وقت بمراسلتنا على ai@sautnajdi.ai فنحذف بريدك نهائياً.",
+            "النشرة البريدية: لا نُصدر نشرة بريدية، ولا نجمع عناوين البريد الإلكتروني لهذا الغرض.",
             "للمنشآت المشتركة وعملائها: تعالج المنصة محتوى المكالمات والمحادثات النصية (الصوت، والنص، والملخصات)، ومنها الرسائل التي يرسلها العملاء إلى المنشأة عبر واتساب وماسنجر فيسبوك وإنستغرام، وبيانات العملاء التي تُدخلها المنشأة (الأسماء، أرقام التواصل، التفضيلات، الحجوزات)، وسجلات الاستخدام — لغرض تشغيل خدمة الرد الآلي والتصعيد البشري التي تعاقدت عليها المنشأة.",
             "لقنوات ميتا (واتساب، ماسنجر، إنستغرام): عندما تربط المنشأة رقم واتساب أو صفحة فيسبوك أو حساب إنستغرام بالمنصة، نستقبل الرسائل التي يرسلها عملاؤها هناك، مع المعرّف الذي تزودنا به ميتا للرد على كل عميل (معرّف خاص بالصفحة أو بحساب إنستغرام، أو رقم واتساب)، ورمز الوصول الذي تصدره ميتا لربط المنشأة. نستخدم ذلك فقط لعرض هذه المحادثات في صندوق المنشأة، والرد نيابةً عنها (بما في ذلك الرد الآلي إذا فعّلته)، وتحويل المحادثة إلى موظفيها. لا نستخدم بيانات ميتا للإعلانات، ولا نبيعها. ولطلب حذفها، راجع تعليمات حذف البيانات المرتبطة في قسم «حقوقك».",
           ],
@@ -225,7 +225,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
   en: {
     privacy: {
       title: "Privacy Policy",
-      updated: "Last updated: 23 November 2026",
+      updated: "Last updated: 25 November 2026",
       intro:
         "This policy explains how the Saut Najdi platform (“the platform”) collects, processes and stores personal data — for visitors of this website, for subscribed businesses, and for their calling customers — in line with Saudi Arabia's Personal Data Protection Law (PDPL).",
       sections: [
@@ -234,7 +234,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           ps: [
             "Website visitors: a cookieless measurement tool provides aggregate page statistics without personal identifiers, and a tag manager is used to manage measurement tags. The tags active today do not build a personal profile of you; if tracking tags that rely on cookies are enabled, we will ask for your consent first and update this policy.",
             "Demo bookings: when you book a demo we collect — through our scheduling provider — your name, email, mobile number, business name, sector, approximate call volume, and any message you include, for the sole purpose of contacting you and preparing the demo.",
-            "Newsletter: when you subscribe to our newsletter we collect only your email address and preferred language, for the sole purpose of sending Saut Najdi updates and AI news. Your email is held in our own private store, is not shared with any third party, and you can unsubscribe at any time by emailing ai@sautnajdi.ai — we then delete it permanently.",
+            "Newsletter: we do not run a newsletter and do not collect email addresses for one.",
             "Subscribed businesses and their customers: the platform processes call and text-conversation content (audio, transcripts, summaries), including the messages customers send the business on WhatsApp, Facebook Messenger and Instagram, the customer records a business enters (names, contact numbers, preferences, bookings), and usage logs — to operate the AI answering and human-handoff service the business contracted for.",
             "Meta channels (WhatsApp, Messenger, Instagram): when a business connects its WhatsApp number, Facebook Page or Instagram account to the platform, we receive the messages its customers send there, the identifier Meta gives us to reply to each customer (a Page-scoped or Instagram-scoped ID, or a WhatsApp number), and the access token Meta issues for the business's connection. We use them only to show these conversations in the business's inbox, reply on its behalf (including AI replies when the business turns them on), and hand a conversation to its staff. We do not use Meta data for advertising and we do not sell it. To ask for its deletion, see the data deletion instructions linked under “Your rights”.",
           ],

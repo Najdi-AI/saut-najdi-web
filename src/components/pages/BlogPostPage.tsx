@@ -3,7 +3,6 @@ import Image from "next/image";
 import { localePath, type Locale } from "@/lib/i18n";
 import { type BlogPost, readingMinutes } from "@/content/blog";
 import { getAllPosts } from "@/lib/allPosts";
-import { NewsletterSignup } from "@/components/NewsletterSignup";
 import {
   formatPostDate,
   blogStrings,
@@ -167,8 +166,6 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
             </ul>
           </div>
         )}
-
-        <NewsletterSignup locale={locale} source="blog-post" />
       </div>
     </article>
   );

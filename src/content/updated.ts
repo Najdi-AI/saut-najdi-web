@@ -57,7 +57,7 @@ export const updated: Record<string, string> = {
   privacy: "2026-11-25",
   terms: "2026-09-27",
   dpa: "2026-11-23",
-  "data-deletion": "2026-11-23",
+  "data-deletion": "2026-11-25",
 };
 
 /** Fallback keeps a new page from emitting an `Invalid Date` before its entry lands. */

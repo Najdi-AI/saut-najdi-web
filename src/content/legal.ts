@@ -155,7 +155,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
     },
     dataDeletion: {
       title: "تعليمات حذف البيانات",
-      updated: "آخر تحديث: 23 نوفمبر 2026",
+      updated: "آخر تحديث: 25 نوفمبر 2026",
       intro:
         "توضّح هذه الصفحة كيف تطلب من صوت نجدي حذف البيانات التي نحتفظ بها عنك، ومنها بيانات المحادثات الواردة عبر واتساب وماسنجر فيسبوك وإنستغرام.",
       sections: [
@@ -209,6 +209,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "4. المدة",
           ps: [
             "ننفّذ الحذف بالتنسيق مع المنشأة التي تخصّها المحادثة، ونؤكده لك بالبريد الإلكتروني خلال 30 يوماً من استلام طلب مستوفٍ.",
+            "نحتفظ برسالة طلبك وبردودنا عليها مدة 12 شهراً بعد إغلاق الطلب، سجلّاً يثبت أننا أجبنا عنه، ثم نحذفها.",
           ],
         },
         {
@@ -352,7 +353,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
     },
     dataDeletion: {
       title: "Data Deletion Instructions",
-      updated: "Last updated: 23 November 2026",
+      updated: "Last updated: 25 November 2026",
       intro:
         "This page explains how to ask Saut Najdi to delete the data we hold about you, including conversation data received through WhatsApp, Facebook Messenger and Instagram.",
       sections: [
@@ -406,6 +407,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           h: "4. Timeframe",
           ps: [
             "We complete the deletion in coordination with the business the conversation belongs to, and confirm it to you by email, within 30 days of receiving a complete request.",
+            "We keep your request email and our replies for 12 months after we close the request, as a record that we answered it, and then delete them.",
           ],
         },
         {

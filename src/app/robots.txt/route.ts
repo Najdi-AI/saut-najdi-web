@@ -12,9 +12,7 @@ const BODY = `# robots.txt — sautnajdi.ai
 
 User-agent: *
 Allow: /
-# The draft-review queue and the cron endpoint. Both are already key-gated and
-# the page sends noindex; this keeps them out of crawl budget as well.
-Disallow: /admin
+# API routes (today only the generated blog covers) stay out of crawl budget.
 Disallow: /api/
 
 # --- AI answer engines: these fetch a page at answer time and are the gate

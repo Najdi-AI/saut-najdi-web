@@ -4,7 +4,8 @@ import { getHiddenSlugs, listPublished, type PublishedPost } from "./draftStore"
 
 /**
  * The blog's single source of posts: content/blog.ts merged with the posts
- * approved from /admin/drafts (stored in Blob — see draftStore.PUBLISHED).
+ * published from the former admin dashboard (removed 2026-11-25; the records
+ * stay in Blob and are read-only now — see draftStore.PUBLISHED).
  *
  * Merged at render time because this project deploys from the CLI, not git,
  * so "publish" cannot mean "rebuild".

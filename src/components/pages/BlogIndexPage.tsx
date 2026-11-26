@@ -3,7 +3,6 @@ import Image from "next/image";
 import { localePath, type Locale } from "@/lib/i18n";
 import { readingMinutes } from "@/content/blog";
 import { getAllPosts } from "@/lib/allPosts";
-import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { formatPostDate, blogStrings, postImage } from "@/lib/blog";
 import { PageHero } from "@/components/page/PageHero";
 import { Section } from "@/components/page/Section";
@@ -68,8 +67,6 @@ export async function BlogIndexPage({ locale }: { locale: Locale }) {
             );
           })}
         </ul>
-
-        <NewsletterSignup locale={locale} source="blog-index" />
       </Section>
     </>
   );

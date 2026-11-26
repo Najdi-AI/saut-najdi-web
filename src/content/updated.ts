@@ -54,7 +54,7 @@ export const updated: Record<string, string> = {
   faq: "2026-11-23",
   pricing: "2026-11-18",
   "refund-policy": "2026-10-13",
-  privacy: "2026-11-23",
+  privacy: "2026-11-25",
   terms: "2026-09-27",
   dpa: "2026-11-23",
   "data-deletion": "2026-11-23",

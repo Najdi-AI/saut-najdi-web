@@ -10,6 +10,10 @@
  * Keys are the sitemap's path keys ("" → "home").
  */
 export const updated: Record<string, string> = {
+  // 2026-12-03 (NAJ-1109): recording retention is 90 days on every plan.
+  // The retention sentence changed on home, faq, pricing, privacy, dpa,
+  // security, the voice-agent and dashboard product pages, and the clinics,
+  // hotels and real-estate solution pages (their FAQs), so those dates move.
   // 2026-11-18: rebrand (decision 185), new visible copy on three pages.
   // The home page was rebuilt section by section with new copy (hero, try the
   // call, how it works, a day with your agent, the missed-calls board, the
@@ -18,27 +22,27 @@ export const updated: Record<string, string> = {
   // /pricing became the four-tier plan walk with the full comparison table.
   // Every other page was restyled only (its text is identical), so its date
   // stands.
-  home: "2026-11-18",
+  home: "2026-12-03",
   "how-it-works": "2026-11-23",
   "product/human-handoff": "2026-11-23",
   // Wave 2 — first publication date of the nine pages in spec P2-22.
-  "product/voice-agent": "2026-11-23",
+  "product/voice-agent": "2026-12-03",
   "product/knowledge-base": "2026-11-23",
-  "product/dashboard": "2026-11-23",
+  "product/dashboard": "2026-12-03",
   "product/agent-builder": "2026-08-09",
   // 2026-08-11 vendor-name scrub: these three carry the processor-category
   // phrasing that replaced named platforms. Restaurants and Retail were
   // edited the same day but only for the dark theme and tap-target fixes —
   // styling is explicitly not a content change, so their dates stand.
-  "solutions/clinics": "2026-11-23",
+  "solutions/clinics": "2026-12-03",
   "solutions/restaurants": "2026-11-23",
-  "solutions/hotels": "2026-11-23",
-  "solutions/real-estate": "2026-11-23",
+  "solutions/hotels": "2026-12-03",
+  "solutions/real-estate": "2026-12-03",
   "solutions/retail": "2026-11-23",
   // 2026-08-10 vendor-name scrub across legal.ts, faq.ts and SecurityPage —
   // named platforms became processor categories plus list-on-request, which
   // rewrote visible disclosure copy on every one of these.
-  security: "2026-11-23",
+  security: "2026-12-03",
   // 2026-08-11: /demo was rebuilt around the three-panel BookingDesk, whose
   // panel copy is ours rather than Cal's.
   demo: "2026-08-11",
@@ -51,12 +55,12 @@ export const updated: Record<string, string> = {
   // The blog INDEX only. Individual posts date themselves from their own
   // `date` field in content/blog.ts — see the note in app/sitemap.ts.
   blog: "2026-08-16",
-  faq: "2026-11-23",
-  pricing: "2026-11-18",
+  faq: "2026-12-03",
+  pricing: "2026-12-03",
   "refund-policy": "2026-10-13",
-  privacy: "2026-11-25",
+  privacy: "2026-12-03",
   terms: "2026-09-27",
-  dpa: "2026-11-23",
+  dpa: "2026-12-03",
   "data-deletion": "2026-11-25",
 };
 

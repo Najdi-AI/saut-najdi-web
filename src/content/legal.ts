@@ -67,7 +67,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "4. مدد الاحتفاظ",
           ps: [
-            "تسجيلات المكالمات: مدة الحفظ حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، وتُحذف تلقائياً عند انتهاء المدة المتفق عليها من تاريخ المكالمة.",
+            "تسجيلات المكالمات: تُحفظ 90 يوماً من تاريخ المكالمة في جميع الباقات، ثم تُحذف تلقائياً، وتُمحى نهائياً من التخزين خلال 7 أيام إضافية.",
             "النصوص والملخصات وسجل العملاء: يُحتفظ بها طوال مدة اشتراك المنشأة لتشغيل الخدمة وسياق العملاء، وتُعالَج وفق تعليمات المنشأة عند انتهاء الاشتراك.",
             "بيانات حجز العرض والتواصل: يُحتفظ بها للمدة اللازمة لمتابعة طلبك ثم لأغراض التعاقد إن تم.",
           ],
@@ -146,7 +146,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
             "• المعالجة لأغراض تشغيل الخدمة حصراً، ووفق تعليمات المنشأة.",
             "• التخزين الدائم داخل المملكة العربية السعودية (الدمام)، مع الإفصاح الكامل عن المعالجين الفرعيين وأماكنهم في قائمة تُسلَّم عند الطلب وتُلحق بالاتفاقية، وإشعار المنشأة قبل أي تغيير فيهم.",
             "• تدابير تقنية وتنظيمية: عزل بيانات كل منشأة على مستوى قاعدة البيانات، وأدوار وصلاحيات، وسجل تدقيق غير قابل للتعديل، وروابط وصول موقعة قصيرة الصلاحية.",
-            "• مدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، مع حذفها تلقائياً عند انتهاء المدة المتفق عليها، وتنفيذ تعليمات المنشأة في بياناتها عند انتهاء الاشتراك.",
+            "• تُحفظ تسجيلات المكالمات 90 يوماً من تاريخ المكالمة في جميع الباقات، ثم تُحذف تلقائياً وتُمحى نهائياً من التخزين خلال 7 أيام إضافية، مع تنفيذ تعليمات المنشأة في بياناتها عند انتهاء الاشتراك.",
             "• الإشعار بأي حادثة تمس البيانات الشخصية وفق المدد النظامية.",
             "• إعانة المنشأة على تلبية طلبات أصحاب البيانات (الاطلاع، التصحيح، الإتلاف).",
           ],
@@ -265,7 +265,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
         {
           h: "4. Retention",
           ps: [
-            "Call recordings: retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise; automatically deleted when the agreed period after the call ends.",
+            "Call recordings: kept for 90 days after the call on every plan, then automatically deleted. Deleted recordings are permanently erased from storage within a further 7 days.",
             "Transcripts, summaries and customer records: retained for the duration of the business's subscription to operate the service, then handled per the business's instructions at termination.",
             "Demo-booking and contact data: retained as long as needed to follow up on your request, then for contracting if it proceeds.",
           ],
@@ -344,7 +344,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
             "• Processing strictly to operate the service, per the business's instructions.",
             "• Permanent storage inside Saudi Arabia (Dammam), with full disclosure of sub-processors and their locations in a list provided on request and attached to this agreement, and notice before any change to them.",
             "• Technical and organisational measures: tenant isolation enforced at the database level, roles and permissions, an append-only audit log, and short-lived signed access links.",
-            "• Recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise; automatic deletion at the end of the agreed period, and execution of the business's instructions for its data at termination.",
+            "• Call recordings are kept for 90 days after the call on every plan, then automatically deleted and permanently erased from storage within a further 7 days; the business's instructions for its data are carried out at termination.",
             "• Notification of any personal-data incident within statutory timelines.",
             "• Assistance with data-subject requests (access, correction, destruction).",
           ],

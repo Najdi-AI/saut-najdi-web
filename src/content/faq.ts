@@ -115,7 +115,7 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "وين تنحفظ بيانات مكالماتي؟",
-          a: "بياناتك في صوت نجدي تنحفظ داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، مع إفصاح كامل عن أماكن معالجة الصوت والذكاء الاصطناعي في سياسة الخصوصية.",
+          a: "بياناتك في صوت نجدي تنحفظ داخل السعودية (الدمام)، وتسجيلات المكالمات تنحفظ 90 يوماً ثم تنحذف تلقائياً، مع إفصاح كامل عن أماكن معالجة الصوت والذكاء الاصطناعي في سياسة الخصوصية.",
         },
         {
           q: "متوافقين مع نظام حماية البيانات الشخصية (PDPL)؟",
@@ -242,7 +242,7 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "Where is my call data stored?",
-          a: "Saut Najdi stores your data in Saudi Arabia (Dammam), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. The privacy policy fully discloses where speech and AI processing happen.",
+          a: "Saut Najdi stores your data in Saudi Arabia (Dammam), and call recordings are kept for 90 days, then automatically deleted. The privacy policy fully discloses where speech and AI processing happen.",
         },
         {
           q: "Are you compliant with the Saudi PDPL?",

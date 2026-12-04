@@ -1,24 +1,30 @@
 import type { Locale } from "@/lib/i18n";
 
 // Capacity/support: signed v3 carried forward from v2, mirrored in the
-// application plan catalog and bilingual plan copy. Sultan approved recording
-// periods on 2026-09-27; policy/storage alignment remains a release dependency.
+// application plan catalog and bilingual plan copy.
+//
+// Recording retention is 90 days on EVERY plan, Enterprise included (owner
+// decision 2026-12-03, NAJ-1109): production deletes every recording at 90
+// days whatever the plan. The per-plan 90/180/365 periods approved 2026-09-27
+// were never enforced; do not reintroduce a per-plan figure here until the
+// platform actually keeps recordings longer.
+export const RECORDING_RETENTION_DAYS = 90;
 const capacity = {
-  essential: { users: 2, agents: 3, days: 90, support: { ar: "خلال يومَي عمل", en: "Within 2 business days" } },
-  growth: { users: 5, agents: 8, days: 180, support: { ar: "خلال يوم عمل", en: "Within 1 business day" } },
-  expansion: { users: 10, agents: 20, days: 365, support: { ar: "خلال 8 ساعات عمل", en: "Within 8 business hours" } },
+  essential: { users: 2, agents: 3, support: { ar: "خلال يومَي عمل", en: "Within 2 business days" } },
+  growth: { users: 5, agents: 8, support: { ar: "خلال يوم عمل", en: "Within 1 business day" } },
+  expansion: { users: 10, agents: 20, support: { ar: "خلال 8 ساعات عمل", en: "Within 8 business hours" } },
 } as const;
 
 export const capacityCopy = {
   ar: {
     title: "فريقك وسعة التشغيل", users: "مستخدمون من فريقك", agents: "وكلاء ذكاء اصطناعي", lines: "مكالمات متزامنة", lineCapacity: "حسب سعة خطك أو مقسمك الحالي", recordings: "حفظ التسجيلات", records: "النصوص والملخصات وسجل العملاء", active: "طوال مدة الاشتراك", support: "الرد على طلبات الدعم", quote: "حسب العقد", day: "يوماً",
     note: "المستخدم حساب لموظف من فريقك، والوكيل مساعد ذكاء اصطناعي تُعدّه لنشاطك. تعتمد المكالمات المتزامنة على سعة خطك الهاتفي أو سعة مقسمك الحالي، وتُؤكد في العرض المكتوب.",
-    draft: "مدة حفظ التسجيلات حسب الباقة: 90 يوماً لأساسي، و180 يوماً لنمو، و365 يوماً لتوسّع، ولمؤسسات حسب العقد. تُؤكد إعدادات الاحتفاظ عند التفعيل. للنصوص والملخصات وسجل العملاء مدد مستقلة.",
+    draft: "مدة حفظ التسجيلات: 90 يوماً في جميع الباقات. للنصوص والملخصات وسجل العملاء مدد مستقلة.",
   },
   en: {
     title: "Your team and operating capacity", users: "Team users", agents: "AI agents", lines: "Simultaneous calls", lineCapacity: "Based on your existing line or PBX", recordings: "Recording retention", records: "Transcripts, summaries & customer records", active: "During the subscription", support: "Support response", quote: "By contract", day: "days",
     note: "A user is a team member's account; an AI agent is an assistant configured for your business. Simultaneous calls depend on your existing phone line or PBX capacity, confirmed in the written offer.",
-    draft: "Recording retention: Essential 90 days, Growth 180 days, Expansion 365 days; Enterprise by contract. Retention settings are confirmed at activation. Transcripts, summaries and customer records have separate terms.",
+    draft: "Recording retention: 90 days on every plan. Transcripts, summaries and customer records have separate terms.",
   },
 } as const;
 
@@ -29,7 +35,7 @@ export function planCapacityRows(key: string, locale: Locale) {
     { key: "users", label: t.users, value: p ? String(p.users) : t.quote },
     { key: "agents", label: t.agents, value: p ? String(p.agents) : t.quote },
     { key: "lines", label: t.lines, value: t.lineCapacity },
-    { key: "recordings", label: t.recordings, value: p ? `${p.days} ${t.day}` : t.quote },
+    { key: "recordings", label: t.recordings, value: `${RECORDING_RETENTION_DAYS} ${t.day}` },
     { key: "records", label: t.records, value: t.active },
     { key: "support", label: t.support, value: p ? p.support[locale] : t.quote },
   ];

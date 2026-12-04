@@ -48,7 +48,7 @@ const t = {
       },
       {
         title: "هل تسجيل المكالمات متوافق مع نظام حماية البيانات الشخصية؟",
-        body: "التسجيلات في المنطقة نفسها، وتُحفظ 90 يوماً في جميع الباقات ثم تُحذف تلقائياً، ولا تُفتح إلا عبر روابط موقَّعة قصيرة الصلاحية، ويُدوَّن كل اطلاع في سجل التدقيق. ويبقى إشعار المتصل والأساس النظامي مسؤولية المنشأة المشغِّلة، ويمكن ضبط جملة الافتتاح لتتضمن إشعاراً بالتسجيل.",
+        body: "التسجيلات في المنطقة نفسها. مدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، ولا تُفتح إلا عبر روابط موقَّعة قصيرة الصلاحية، ويُدوَّن كل اطلاع في سجل التدقيق. ويبقى إشعار المتصل والأساس النظامي مسؤولية المنشأة المشغِّلة، ويمكن ضبط جملة الافتتاح لتتضمن إشعاراً بالتسجيل.",
         link: null,
       },
       {
@@ -95,7 +95,7 @@ const t = {
       },
       {
         title: "Is recording customer calls PDPL compliant?",
-        body: "Recordings sit in the same region and are kept for 90 days on every plan, then automatically deleted. They open only through short-lived signed links, and every access is written to the audit log. Notifying the caller and establishing a lawful basis remain the operating organisation's responsibility — and the agent's opening line can carry a recording notice.",
+        body: "Recordings sit in the same region; recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. They open only through short-lived signed links, and every access is written to the audit log. Notifying the caller and establishing a lawful basis remain the operating organisation's responsibility — and the agent's opening line can carry a recording notice.",
         link: null,
       },
       {

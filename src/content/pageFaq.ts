@@ -102,7 +102,7 @@ export const dashboardFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "كم تبقى تسجيلات المكالمات محفوظة؟",
-      a: "تُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً. وأي تشغيل يتم عبر رابط موقّع قصير الصلاحية.",
+      a: "مدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، وتُحذف تلقائياً عند انتهاء المدة المتفق عليها. وأي تشغيل يتم عبر رابط موقّع قصير الصلاحية.",
     },
     {
       q: "أقدر أطلع بياناتي من المنصة؟",
@@ -120,7 +120,7 @@ export const dashboardFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "How long are call recordings kept?",
-      a: "Recordings are kept for 90 days on every plan, then automatically deleted. Playback happens through a short-lived signed link.",
+      a: "Recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Recordings are automatically deleted at the end of the agreed period. Playback happens through a short-lived signed link.",
     },
     {
       q: "Can I get my data out of the platform?",
@@ -214,7 +214,7 @@ export const securityFaq: Record<Locale, FaqItem[]> = {
   ar: [
     {
       q: "أين تُخزَّن بيانات مكالماتي تحديداً؟",
-      a: "التخزين الدائم داخل السعودية (الدمام) عبر شبكة خاصة، وتُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً.",
+      a: "التخزين الدائم داخل السعودية (الدمام) عبر شبكة خاصة، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات.",
     },
     {
       q: "هل تُعالَج البيانات داخل السعودية؟",
@@ -232,7 +232,7 @@ export const securityFaq: Record<Locale, FaqItem[]> = {
   en: [
     {
       q: "Where exactly is my call data stored?",
-      a: "Permanent storage is in Saudi Arabia (Dammam) over private networking, and recordings are kept for 90 days on every plan, then automatically deleted.",
+      a: "Permanent storage is in Saudi Arabia (Dammam) over private networking, and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise.",
     },
     {
       q: "Is data processed inside Saudi Arabia?",
@@ -306,7 +306,7 @@ export const clinicsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ بيانات مرضانا؟",
-      a: "التخزين الدائم داخل السعودية (الدمام)، وتُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً، وكل اطلاع يتسجل في سجل تدقيق. والمعالجة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات، وكل اطلاع يتسجل في سجل تدقيق. والمعالجة في صفحة الأمان.",
     },
   ],
   en: [
@@ -324,7 +324,7 @@ export const clinicsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where is our patients' data stored?",
-      a: "Permanent storage is in Saudi Arabia (Dammam), and recordings are kept for 90 days on every plan, then automatically deleted. Every access is written to an audit log. Processing is set out on the security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Every access is written to an audit log. Processing is set out on the security page.",
     },
   ],
 };
@@ -390,7 +390,7 @@ export const hotelsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ تسجيلات مكالمات نزلائنا؟",
-      a: "التخزين الدائم داخل السعودية (الدمام)، وتُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
     },
     {
       q: "إذا انزعج النزيل، وش يسوي الوكيل؟",
@@ -416,7 +416,7 @@ export const hotelsFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where are recordings of our guests' calls stored?",
-      a: "Permanent storage is in Saudi Arabia (Dammam), and recordings are kept for 90 days on every plan, then automatically deleted. Realtime speech processing transits global providers — detailed on our security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
     },
     {
       q: "What does the agent do with an upset guest?",
@@ -450,7 +450,7 @@ export const realEstateFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "وين تنحفظ بيانات مستفسرينا؟",
-      a: "التخزين الدائم داخل السعودية (الدمام)، وتُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
+      a: "التخزين الدائم داخل السعودية (الدمام)، ومدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات. والمعالجة اللحظية للصوت تمر عبر مزودين عالميين — مفصّلة في صفحة الأمان.",
     },
   ],
   en: [
@@ -476,7 +476,7 @@ export const realEstateFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Where is our enquirers' data stored?",
-      a: "Permanent storage is in Saudi Arabia (Dammam), and recordings are kept for 90 days on every plan, then automatically deleted. Realtime speech processing transits global providers — detailed on our security page.",
+      a: "Permanent storage is in Saudi Arabia (Dammam), and recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise. Realtime speech processing transits global providers — detailed on our security page.",
     },
   ],
 };

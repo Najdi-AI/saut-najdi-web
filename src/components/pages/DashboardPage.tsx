@@ -48,7 +48,7 @@ const t = {
       {
         title: "وش يطلع لي في سجل المكالمات بالضبط؟",
         body:
-          "كل مكالمة سطر تفتحه: التسجيل تشغّله من مكانك، والنص الكامل — كلام العميل والوكيل بالترتيب — وملخص عربي يختصرها في ثوانٍ، ومؤشر مزاج المكالمة. تقيّمها بالنجوم وتحط عليها وسوماً زي «شكوى» أو «سؤال سعر». والنص قابل للبحث، فلو قال عميل «قلت لكم قبل شهر» تقرأ اللي انقال بالحرف. التسجيلات تُفتح بروابط موقّعة قصيرة الصلاحية. تُحفظ التسجيلات 90 يوماً في جميع الباقات ثم تُحذف تلقائياً.",
+          "كل مكالمة سطر تفتحه: التسجيل تشغّله من مكانك، والنص الكامل — كلام العميل والوكيل بالترتيب — وملخص عربي يختصرها في ثوانٍ، ومؤشر مزاج المكالمة. تقيّمها بالنجوم وتحط عليها وسوماً زي «شكوى» أو «سؤال سعر». والنص قابل للبحث، فلو قال عميل «قلت لكم قبل شهر» تقرأ اللي انقال بالحرف. التسجيلات تُفتح بروابط موقّعة قصيرة الصلاحية. مدة حفظ التسجيلات حسب شروط الباقة المؤكدة عند التفعيل: 90 يوماً لأساسي، و180 لنمو، و365 لتوسّع، وبحسب العقد للمؤسسات.",
       },
       {
         title: "أشوف أرقام أداء نشاطي؟",
@@ -99,7 +99,7 @@ const t = {
       {
         title: "What exactly is in the call log?",
         body:
-          "Every call is a row you can open: the recording, playable in place; the full transcript, caller and agent in order; an Arabic summary that compresses the call into seconds of reading; and a sentiment read. You can rate it with stars and tag it — complaint, pricing question, cancelled booking. Transcripts are searchable, so “I told you this a month ago” becomes something you can read rather than argue about. Recordings open only through short-lived signed links. Recordings are kept for 90 days on every plan, then automatically deleted.",
+          "Every call is a row you can open: the recording, playable in place; the full transcript, caller and agent in order; an Arabic summary that compresses the call into seconds of reading; and a sentiment read. You can rate it with stars and tag it — complaint, pricing question, cancelled booking. Transcripts are searchable, so “I told you this a month ago” becomes something you can read rather than argue about. Recordings open only through short-lived signed links. Recording retention follows the plan terms confirmed at activation: 90 days for Essential, 180 for Growth, 365 for Expansion, and by contract for Enterprise.",
       },
       {
         title: "Do I get performance numbers for my own operation?",

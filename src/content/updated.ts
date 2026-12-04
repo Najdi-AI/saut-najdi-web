@@ -58,7 +58,9 @@ export const updated: Record<string, string> = {
   faq: "2026-12-03",
   pricing: "2026-12-03",
   "refund-policy": "2026-10-13",
-  privacy: "2026-12-03",
+  // 2026-12-04: privacy section 3 states "outside Saudi Arabia" on the Gemini/Claude
+  // and Document AI lines, and names staff browser-push alerts (processor disclosure).
+  privacy: "2026-12-04",
   terms: "2026-09-27",
   dpa: "2026-12-03",
   "data-deletion": "2026-11-25",

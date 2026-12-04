@@ -28,7 +28,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
   ar: {
     privacy: {
       title: "سياسة الخصوصية",
-      updated: "آخر تحديث: 25 نوفمبر 2026",
+      updated: "آخر تحديث: 4 ديسمبر 2026",
       intro:
         "تُبيّن هذه السياسة كيف تجمع منصة صوت نجدي («المنصة») البيانات الشخصية وتعالجها وتخزنها، لزوّار هذا الموقع وللمنشآت المشتركة وعملائها المتصلين، بما يتوافق مع نظام حماية البيانات الشخصية السعودي (PDPL).",
       sections: [
@@ -53,13 +53,14 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           ps: [
             "التزاماً بمتطلبات الإفصاح عن نقل البيانات عبر الحدود في النظام، نُبيّن فئات المعالجين وأماكن معالجتهم:",
             "• تحويل كلام المكالمات إلى نص: خدمة التعرّف على الكلام من Google (Chirp) عبر نقطة معالجتها الأوروبية، وDeepgram بديلاً احتياطياً عند تعذّرها — معالجة خارج المملكة.",
-            "• فهم اللغة وردود الذكاء الاصطناعي وتفريغ الرسائل الصوتية: نماذج Gemini من Google عبر نقاطها العالمية، ونماذج Claude من Anthropic بديلاً احتياطياً تلقائياً عند تعذّر Gemini.",
+            "• فهم اللغة وردود الذكاء الاصطناعي وتفريغ الرسائل الصوتية: نماذج Gemini من Google عبر نقاطها العالمية، ونماذج Claude من Anthropic بديلاً احتياطياً تلقائياً عند تعذّر Gemini — معالجة خارج المملكة.",
             "• توليد الصوت واستنساخه: ElevenLabs، وCartesia لبعض الأصوات وبديلاً احتياطياً عند تعذّر ElevenLabs — معالجة خارج المملكة.",
-            "• التعرّف الضوئي على مستندات قاعدة المعرفة: Google Document AI — عبر نقطة معالجتها الأوروبية.",
+            "• التعرّف الضوئي على مستندات قاعدة المعرفة: Google Document AI — عبر نقطة معالجتها الأوروبية، خارج المملكة.",
             "• مزوّد استضافة هذا الموقع وقياس زياراته (بلا ملفات تعريف ارتباط) — معالج خارج المملكة.",
             "• مزوّد خدمة حجز العرض التعريفي — معالج خارج المملكة.",
             "• ميتا (واتساب وماسنجر وإنستغرام)، عندما تربط المنشأة هذه القنوات — تمر الرسائل وردودنا عبر منصة ميتا خارج المملكة.",
             "• تيليجرام، عندما تربط المنشأة هذه القناة — تمر الرسائل وردودنا عبر منصة تيليجرام خارج المملكة.",
+            "• تنبيهات الموظفين: عند تفعيل موظفي المنشأة لتنبيهات المتصفح، تُسلّم خدمة الإشعارات في متصفحهم (التي يشغّلها مزوّد المتصفح) تنبيهاً مشفّراً لا يتضمن اسم المتصل ولا رقمه ولا محتوى الرسالة — خارج المملكة.",
             "• نظام إدارة العلاقات الذي تصل إليه بيانات الحجوزات — يُدرَج ضمن القائمة فور اعتماده.",
             "قائمة المعالجين الفرعيين بأسمائهم وأماكن معالجتهم متاحة عند الطلب، وتُلحق باتفاقية معالجة البيانات عند التعاقد. ونُشعر المنشآت المشتركة قبل أي تغيير عليها. للطلب: ai@sautnajdi.ai.",
           ],
@@ -226,7 +227,7 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
   en: {
     privacy: {
       title: "Privacy Policy",
-      updated: "Last updated: 25 November 2026",
+      updated: "Last updated: 4 December 2026",
       intro:
         "This policy explains how the Saut Najdi platform (“the platform”) collects, processes and stores personal data — for visitors of this website, for subscribed businesses, and for their calling customers — in line with Saudi Arabia's Personal Data Protection Law (PDPL).",
       sections: [
@@ -251,13 +252,14 @@ export const legal: Record<Locale, Record<"privacy" | "terms" | "dpa" | "dataDel
           ps: [
             "In line with the PDPL's cross-border transfer disclosure requirements, these are the categories of processor your data transits and where they process it:",
             "• Speech-to-text for calls: Google's speech recognition (Chirp) via its European processing endpoint, with Deepgram as a backup when Chirp is unavailable — processed outside Saudi Arabia.",
-            "• Language understanding, AI replies and voice-note transcription: Google's Gemini models via Google's global endpoints, with Anthropic's Claude models as an automatic backup when Gemini fails.",
+            "• Language understanding, AI replies and voice-note transcription: Google's Gemini models via Google's global endpoints, with Anthropic's Claude models as an automatic backup when Gemini fails — processed outside Saudi Arabia.",
             "• Voice generation and voice cloning: ElevenLabs, and Cartesia for some voices and as a backup when ElevenLabs is unavailable — processed outside Saudi Arabia.",
-            "• OCR of knowledge-base documents: Google Document AI — via its European processing endpoint.",
+            "• OCR of knowledge-base documents: Google Document AI — via its European processing endpoint, outside Saudi Arabia.",
             "• Our website hosting and cookieless analytics provider — a processor outside Saudi Arabia.",
             "• Our demo scheduling provider — a processor outside Saudi Arabia.",
             "• Meta (WhatsApp, Messenger and Instagram), when a business connects those channels — messages and our replies pass through Meta's platform, outside Saudi Arabia.",
             "• Telegram, when a business connects it — messages and our replies pass through Telegram's platform, outside Saudi Arabia.",
+            "• Staff notifications: when a business's staff turn on browser alerts, their browser's push service (run by the browser's vendor) delivers an encrypted alert that carries no caller name, number or message content — outside Saudi Arabia.",
             "• The CRM system receiving booking data — added to the list once selected.",
             "The sub-processor list, with names and processing locations, is available on request and is attached to the data processing agreement on contracting. Subscribing businesses are notified before any change to it. To request it: ai@sautnajdi.ai.",
           ],

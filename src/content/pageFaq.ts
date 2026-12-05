@@ -492,7 +492,7 @@ export const retailFaq: Record<Locale, FaqItem[]> = {
     {
       q: "يرد على واتساب وتيليجرام بعد؟",
       // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
-      a: `واتساب ${whatsappVia.ar} وتيليجرام ومحادثة الموقع تجي في صندوق فريقك الموحد، والرد الآلي يجاوب من قاعدة معرفتك حسب إعداد حسابك.`,
+      a: `واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ومحادثة الموقع تجي في صندوق فريقك الموحد، والرد الآلي يجاوب من قاعدة معرفتك حسب إعداد حسابك.`,
     },
     {
       q: "عندنا كذا فرع — الوكيل يفرق بينها؟",
@@ -518,7 +518,7 @@ export const retailFaq: Record<Locale, FaqItem[]> = {
     },
     {
       q: "Does it answer WhatsApp and Telegram too?",
-      a: `The text channels — WhatsApp ${whatsappVia.en}, Telegram and website chat — land in one shared team inbox, and automatic replies answer from your knowledge base depending on your account's configuration.`,
+      a: `The text channels — WhatsApp ${whatsappVia.en}, Instagram, Messenger, Telegram and website chat — land in one shared team inbox, and automatic replies answer from your knowledge base depending on your account's configuration.`,
     },
     {
       q: "We have several branches — does the agent distinguish between them?",

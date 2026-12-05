@@ -95,11 +95,11 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
         {
           q: "يشتغل على واتساب والرسائل؟",
           // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
-          a: `صوت نجدي مو بس مكالمات — يغطي القنوات النصية بعد: واتساب ${whatsappVia.ar} وتيليجرام ودردشة موقعك، كلها تجتمع في صندوق واحد لفريقك، وموظفك يقدر يدخل على أي محادثة بأي لحظة.`,
+          a: `صوت نجدي مو بس مكالمات — يغطي القنوات النصية بعد: واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ودردشة موقعك، كلها تجتمع في صندوق واحد لفريقك، وموظفك يقدر يدخل على أي محادثة بأي لحظة.`,
         },
         {
           q: "أقدر أجمع المكالمات والواتساب والتيليجرام في مكان واحد؟",
-          a: "صوت نجدي يجمع المكالمات وواتساب وتيليجرام ودردشة موقعك في صندوق وارد واحد لفريقك، فالموظف يشوف كل محادثات العميل في مكان واحد بدل ما يتنقل بين أربعة تطبيقات — ويقدر يدخل على أي محادثة بأي لحظة.",
+          a: "صوت نجدي يجمع المكالمات وواتساب وإنستغرام وماسنجر وتيليجرام ودردشة موقعك في صندوق وارد واحد لفريقك، فالموظف يشوف كل محادثات العميل في مكان واحد بدل ما يتنقل بين ستة تطبيقات — ويقدر يدخل على أي محادثة بأي لحظة.",
         },
         {
           q: "من وين يجيب الوكيل الإجابات؟",
@@ -222,11 +222,11 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "Does it work on WhatsApp and messages?",
-          a: `Saut Najdi covers text channels alongside calls: WhatsApp ${whatsappVia.en}, Telegram and your website chat — all landing in one inbox for your team, where an employee can step into any conversation at any moment.`,
+          a: `Saut Najdi covers text channels alongside calls: WhatsApp ${whatsappVia.en}, Instagram, Messenger, Telegram and your website chat — all landing in one inbox for your team, where an employee can step into any conversation at any moment.`,
         },
         {
           q: "Can I bring calls, WhatsApp and Telegram into one place?",
-          a: "Saut Najdi brings calls, WhatsApp, Telegram and your website chat into a single team inbox, so an employee sees all of a customer's conversations in one place instead of switching between four apps — and can step into any of them at any moment.",
+          a: "Saut Najdi brings calls, WhatsApp, Instagram, Messenger, Telegram and your website chat into a single team inbox, so an employee sees all of a customer's conversations in one place instead of switching between six apps — and can step into any of them at any moment.",
         },
         {
           q: "Where does the agent get its answers?",

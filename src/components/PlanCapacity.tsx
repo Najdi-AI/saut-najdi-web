@@ -47,7 +47,7 @@ export function planFeatureRows(key: string, locale: Locale) {
   const index = ({ essential: 0, growth: 1, expansion: 2 } as Record<string, number>)[key] ?? 3;
   const rows = [
     [t("24/7 AI answering, builder & knowledge base", "رد آلي على مدار الساعة وبناء الوكيل وقاعدة المعرفة"), [yes, yes, yes, yes]],
-    [t("Text channels", "القنوات النصية"), [t("Website chat", "دردشة الموقع"), t("Website, WhatsApp & Telegram", "الموقع وواتساب وتيليجرام"), t("Website, WhatsApp & Telegram", "الموقع وواتساب وتيليجرام"), quote]],
+    [t("Text channels", "القنوات النصية"), [t("Website chat", "دردشة الموقع"), t("Website, WhatsApp, Instagram, Messenger & Telegram", "الموقع وواتساب وإنستغرام وماسنجر وتيليجرام"), t("Website, WhatsApp, Instagram, Messenger & Telegram", "الموقع وواتساب وإنستغرام وماسنجر وتيليجرام"), quote]],
     [t("Customer history & human handoff", "سجل العملاء والتحويل لموظف"), [yes, yes, yes, yes]],
     [t("Shared team inbox", "صندوق وارد مشترك للفريق"), [no, yes, yes, yes]],
     [t("Active automated workflows", "مسارات أتمتة نشطة"), [no, "3", "15", quote]],

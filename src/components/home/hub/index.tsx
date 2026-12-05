@@ -22,8 +22,8 @@ const Run = ({ text }: { text: Text }) =>
   );
 
 const SIDES: Channel[][] = [
-  ["phone", "whatsapp", "telegram"],
-  ["web", "grandstream", "sip"],
+  ["phone", "whatsapp", "instagram", "messenger"],
+  ["telegram", "web", "grandstream", "sip"],
 ];
 const PBX: Channel[] = ["grandstream", "sip"];
 

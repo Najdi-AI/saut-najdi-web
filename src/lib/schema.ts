@@ -53,6 +53,8 @@ const KNOWS_ABOUT = {
     "التعرف على الكلام العربي",
     "قواعد المعرفة العربية",
     "واتساب للأعمال",
+    "إنستغرام",
+    "ماسنجر",
     "تيليجرام",
     "نظام حماية البيانات الشخصية السعودي (PDPL)",
   ],
@@ -67,6 +69,8 @@ const KNOWS_ABOUT = {
     "Arabic speech recognition",
     "Arabic knowledge bases",
     "WhatsApp Business",
+    "Instagram",
+    "Messenger",
     "Telegram",
     "Saudi Personal Data Protection Law (PDPL)",
   ],
@@ -182,7 +186,7 @@ export function softwareApplication(locale: Locale): JsonLd {
           "قاعدة معرفة عربية من ملفات PDF وWord مع تعرّف ضوئي عربي",
           "حجوزات ومواعيد تلقائية مع تقويم للفريق",
           // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
-          `قنوات نصية: واتساب ${whatsappVia.ar} وتيليجرام ودردشة الموقع في صندوق موحد`,
+          `قنوات نصية: واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ودردشة الموقع في صندوق موحد`,
           "لوحة تحكم بسجل المكالمات والنصوص والتسجيلات والملخصات",
           "سجل تدقيق غير قابل للتعديل واحتفاظ بالتسجيلات حسب الباقة والعقد",
         ]
@@ -192,7 +196,7 @@ export function softwareApplication(locale: Locale): JsonLd {
           "Live supervision: listen, whisper, or take over from the dashboard",
           "Arabic knowledge base from PDF/Word documents with true Arabic OCR",
           "Automatic bookings with a team-managed reservations calendar",
-          `Text channels: WhatsApp ${whatsappVia.en}, Telegram and website chat in one inbox`,
+          `Text channels: WhatsApp ${whatsappVia.en}, Instagram, Messenger, Telegram and website chat in one inbox`,
           "Dashboard with call logs, transcripts, recordings and summaries",
           "Append-only audit log and recording retention according to the plan and contract",
         ];

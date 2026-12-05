@@ -1,7 +1,10 @@
 import type { Locale } from "@/lib/i18n";
 
-/** The six channel tiles, by key. Phone systems: Grandstream and any SIP PBX (decision 183). */
-export type Channel = "phone" | "whatsapp" | "telegram" | "web" | "grandstream" | "sip";
+/**
+ * The eight channel tiles, by key. Phone systems: Grandstream and any SIP PBX (decision 183). Instagram and
+ * Messenger joined on 2026-12-05 (NAJ-1157, decision 266).
+ */
+export type Channel = "phone" | "whatsapp" | "instagram" | "messenger" | "telegram" | "web" | "grandstream" | "sip";
 
 /** Text, or [before, island, after] where the island (a figure, a Latin name) is set LTR. */
 export type Text = string | readonly string[];
@@ -23,6 +26,8 @@ export const hubCopy = {
     tiles: {
       phone: "الهاتف",
       whatsapp: "واتساب",
+      instagram: "إنستغرام",
+      messenger: "ماسنجر",
       telegram: "تيليجرام",
       web: "دردشة الموقع",
       grandstream: ["", "Grandstream"],
@@ -33,6 +38,8 @@ export const hubCopy = {
     labels: {
       phone: "الهاتف",
       whatsapp: "واتساب",
+      instagram: "إنستغرام",
+      messenger: "ماسنجر",
       telegram: "تيليجرام",
       web: "دردشة الموقع",
       grandstream: ["", "Grandstream"],
@@ -40,8 +47,10 @@ export const hubCopy = {
     },
     rows: [
       { ch: "telegram", who: "خالد", msg: "وصلني التأكيد، مشكورين", time: "8:15", half: "م" },
+      { ch: "instagram", who: "ريم", msg: "فيه مواعيد الليلة؟", time: "7:20", half: "م" },
       { ch: "phone", who: "تحويل لأحمد", msg: "سؤال طبي، ومعه الملخص", time: "6:10", half: "م" },
       { ch: "web", who: "زائر الموقع", msg: "تفتحون يوم الجمعة؟", time: "4:20", half: "م" },
+      { ch: "messenger", who: "فهد", msg: "كم سعر التنظيف؟", time: "2:45", half: "م" },
       { ch: "whatsapp", who: "نورة", msg: "أجي قبل الموعد بكم دقيقة؟", time: "1:30", half: "م" },
       { ch: "sip", who: "الفرع الثاني", msg: ["مكالمة عبر ", "SIP", " · يبي يأكد حجز"], time: "10:15", half: "ص" },
       { ch: "phone", who: "عميل جديد", msg: ["انحجز له تنظيف بكرة ", "4:30", " العصر"], time: "9:05", half: "ص", dup: true },
@@ -57,6 +66,8 @@ export const hubCopy = {
     tiles: {
       phone: "Phone",
       whatsapp: "WhatsApp",
+      instagram: "Instagram",
+      messenger: "Messenger",
       telegram: "Telegram",
       web: "Website chat",
       grandstream: "Grandstream",
@@ -67,6 +78,8 @@ export const hubCopy = {
     labels: {
       phone: "Phone",
       whatsapp: "WhatsApp",
+      instagram: "Instagram",
+      messenger: "Messenger",
       telegram: "Telegram",
       web: "Website chat",
       grandstream: "Grandstream",
@@ -74,8 +87,10 @@ export const hubCopy = {
     },
     rows: [
       { ch: "telegram", who: "Khalid", msg: "Got the confirmation, thank you", time: "8:15", half: "pm" },
+      { ch: "instagram", who: "Reem", msg: "Any appointments free tonight?", time: "7:20", half: "pm" },
       { ch: "phone", who: "Handed to Ahmed", msg: "Medical question, with the summary", time: "6:10", half: "pm" },
       { ch: "web", who: "Website visitor", msg: "Are you open on Friday?", time: "4:20", half: "pm" },
+      { ch: "messenger", who: "Fahad", msg: "How much is a cleaning?", time: "2:45", half: "pm" },
       { ch: "whatsapp", who: "Noura", msg: "How early should I come for my appointment?", time: "1:30", half: "pm" },
       { ch: "sip", who: "Second branch", msg: "Call over SIP · wants to confirm a booking", time: "10:15", half: "am" },
       { ch: "phone", who: "New customer", msg: ["Booked a cleaning for tomorrow at ", "4:30", " pm"], time: "9:05", half: "am", dup: true },

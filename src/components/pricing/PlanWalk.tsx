@@ -57,7 +57,7 @@ const copy: Record<
     ),
     includes: {
       essential: "يرد على المكالمات ودردشة موقعك، ويحوّل لموظفك، مع تقارير أساسية.",
-      growth: "كل اللي في أساسي، مع واتساب وتيليجرام وصندوق وارد مشترك، وتسمع المكالمة وتستلمها وهي شغالة.",
+      growth: "كل اللي في أساسي، مع واتساب وإنستغرام وماسنجر وتيليجرام وصندوق وارد مشترك، وتسمع المكالمة وتستلمها وهي شغالة.",
       expansion: "كل اللي في نمو، مع مسارات أتمتة أكثر وتقارير لكل فرع.",
     },
     said: "الباقة: ",
@@ -95,7 +95,7 @@ const copy: Record<
     includes: {
       essential: "Voice answering and website chat, human handoff and basic reports.",
       growth:
-        "Everything in Essential, plus WhatsApp, Telegram, a shared inbox, and listening in on live calls and taking them over.",
+        "Everything in Essential, plus WhatsApp, Instagram, Messenger, Telegram, a shared inbox, and listening in on live calls and taking them over.",
       expansion: "Everything in Growth, plus more automated workflows and per-branch reporting.",
     },
     said: "Plan: ",

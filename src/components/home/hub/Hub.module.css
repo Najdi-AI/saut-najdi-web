@@ -9,6 +9,10 @@
  * so white text clears 4.5:1: Najdi Red's pressed shade for the phone
  * (5.79:1; Najdi Red itself is 4.39:1) and a deeper blue for Telegram
  * (5.26:1; brand blue is 4.45:1). The row dots keep the brand hues.
+ * Instagram and Messenger (NAJ-1157, decision 266) take their own hues,
+ * outside the brand set so they don't read as the phone's red or
+ * Telegram's blue: a pink (5.11:1) and a Meta blue (4.82:1), each with a
+ * brighter dot for the dark inbox.
  *
  * Unlayered, so these rules win over Tailwind's layered utilities.
  */
@@ -31,6 +35,14 @@
   --on: var(--color-charcoal);
   --dot: var(--color-cyan);
 }
+.board [data-ch="instagram"] {
+  --c: #c13584;
+  --dot: #e1306c;
+}
+.board [data-ch="messenger"] {
+  --c: #0866ff;
+  --dot: #3d8bff;
+}
 .board [data-ch="telegram"] {
   --c: #4f5fdb;
   --dot: var(--color-blue);
@@ -51,7 +63,7 @@
   display: grid;
   grid-column: span 3;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 .ch {
@@ -200,6 +212,8 @@
 /* A tile's rows light up while it is focused by keyboard or pressed. */
 .board:has(.ch[data-ch="phone"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="phone"],
 .board:has(.ch[data-ch="whatsapp"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="whatsapp"],
+.board:has(.ch[data-ch="instagram"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="instagram"],
+.board:has(.ch[data-ch="messenger"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="messenger"],
 .board:has(.ch[data-ch="telegram"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="telegram"],
 .board:has(.ch[data-ch="web"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="web"],
 .board:has(.ch[data-ch="grandstream"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="grandstream"],
@@ -218,6 +232,8 @@
   }
   .board:has(.ch[data-ch="phone"]:hover) .row[data-ch="phone"],
   .board:has(.ch[data-ch="whatsapp"]:hover) .row[data-ch="whatsapp"],
+  .board:has(.ch[data-ch="instagram"]:hover) .row[data-ch="instagram"],
+  .board:has(.ch[data-ch="messenger"]:hover) .row[data-ch="messenger"],
   .board:has(.ch[data-ch="telegram"]:hover) .row[data-ch="telegram"],
   .board:has(.ch[data-ch="web"]:hover) .row[data-ch="web"],
   .board:has(.ch[data-ch="grandstream"]:hover) .row[data-ch="grandstream"],
@@ -245,16 +261,16 @@
   }
 }
 @media (min-width: 1101px) {
-  .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="telegram"]) {
+  .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"], [data-ch="messenger"]) {
     --from: -56px;
   }
-  .row:is([data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
+  .row:is([data-ch="telegram"], [data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
     --from: 56px;
   }
-  [dir="rtl"] .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="telegram"]) {
+  [dir="rtl"] .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"], [data-ch="messenger"]) {
     --from: 56px;
   }
-  [dir="rtl"] .row:is([data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
+  [dir="rtl"] .row:is([data-ch="telegram"], [data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
     --from: -56px;
   }
 }

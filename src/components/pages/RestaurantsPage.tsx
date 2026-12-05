@@ -165,7 +165,7 @@ const t = {
         "وقبل النشر تجربه في المحادثة التجريبية وتشوف من وين جاب الجواب. والنشر: مسودة، ثم مراجعة، ثم نسخة ترجع لها.",
       channelsHeading: "ومو بس المكالمات",
       // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
-      channels: `واتساب ${whatsappVia.ar} وتيليجرام ودردشة موقعك في نفس الصندوق وبنفس قاعدة المعرفة — تاريخ الزبون قدام موظفك.`,
+      channels: `واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ودردشة موقعك في نفس الصندوق وبنفس قاعدة المعرفة — تاريخ الزبون قدام موظفك.`,
       kbLinkLead: "تفاصيل بنائها وتحديثها في ",
       kbLinkText: "صفحة قاعدة المعرفة",
       securityLead: "ووين تنحفظ بيانات زبائنك وتسجيلاتك — ",
@@ -310,7 +310,7 @@ const t = {
       testing:
         "Before publishing you check it yourself in the test chat and see where each answer came from. Publishing is deliberate: a draft, a review, then a version you can roll back to.",
       channelsHeading: "And not only calls",
-      channels: `WhatsApp Business ${whatsappVia.en}, Telegram and your website chat drop into the same inbox and answer from the same knowledge base — the guest's history in front of your employee.`,
+      channels: `WhatsApp Business ${whatsappVia.en}, Instagram, Messenger, Telegram and your website chat drop into the same inbox and answer from the same knowledge base — the guest's history in front of your employee.`,
       kbLinkLead: "How it is assembled and updated is on the ",
       kbLinkText: "knowledge base page",
       securityLead: "Exactly where your guests' data and recordings are stored — ",

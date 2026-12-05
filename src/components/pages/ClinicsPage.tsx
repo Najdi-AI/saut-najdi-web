@@ -165,7 +165,7 @@ const t = {
       testing: "وقبل النشر تجربه في المحادثة التجريبية وتشوف من وين جاب الجواب.",
       channelsHeading: "ومو بس المكالمات",
       // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
-      channels: `واتساب ${whatsappVia.ar} وتيليجرام ودردشة موقعك في نفس الصندوق وبنفس قاعدة المعرفة — تاريخ المريض في مكان واحد.`,
+      channels: `واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ودردشة موقعك في نفس الصندوق وبنفس قاعدة المعرفة — تاريخ المريض في مكان واحد.`,
       kbLinkLead: "طريقة بنائها وتحديثها في ",
       kbLinkText: "صفحة قاعدة المعرفة",
       securityLead: "ووين تنحفظ بيانات مرضاك وتُعالَج — ",
@@ -308,7 +308,7 @@ const t = {
         "The hardest document in a clinic is the one that never sits still: the rota is redrawn weekly. Upload it as it is and edit it in one place.",
       testing: "Before publishing you check it yourself in the test chat and see where each answer came from.",
       channelsHeading: "And not only calls",
-      channels: `WhatsApp Business ${whatsappVia.en}, Telegram and your website chat land in the same inbox and answer from the same knowledge base — the patient's history in one place.`,
+      channels: `WhatsApp Business ${whatsappVia.en}, Instagram, Messenger, Telegram and your website chat land in the same inbox and answer from the same knowledge base — the patient's history in one place.`,
       kbLinkLead: "How it is built and kept current is on the ",
       kbLinkText: "knowledge base page",
       securityLead: "Exactly where your patients' data is stored and processed — ",

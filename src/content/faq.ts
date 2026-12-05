@@ -137,7 +137,7 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
         { q: "ما حصة التجربة؟", a: billingTerms.ar.trial },
         { q: "كيف أطلب التجهيز؟", a: billingTerms.ar.setup },
         { q: "ما حدود استنساخ الصوت؟", a: billingTerms.ar.cloning },
-        { q: "هل توفرون خطاً هاتفياً؟", a: `${billingTerms.ar.byoc} ${billingTerms.ar.line}` },
+        { q: "هل توفرون خطاً هاتفياً؟", a: billingTerms.ar.line },
         {
           q: "كم تكلفة الوكيل الصوتي في السعودية؟",
           a: "باقاتنا الشهرية معلنة: أساسي 990 ريال مع 9,000 نقطة، نمو 2,900 ريال مع 29,000 نقطة، وتوسّع 6,900 ريال مع 76,666 نقطة. الأسعار لا تشمل ضريبة القيمة المضافة. الدقيقة الصوتية 10 نقاط والمحادثة النصية خلال 24 ساعة 4 نقاط. رسوم التجهيز تُوضح في عرض مكتوب بعد العرض التعريفي، ولا توجد رسوم تجاوز للحصة.",
@@ -264,7 +264,7 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
         { q: "What does the trial include?", a: billingTerms.en.trial },
         { q: "How do I request setup?", a: billingTerms.en.setup },
         { q: "What are the voice cloning limits?", a: billingTerms.en.cloning },
-        { q: "Do you provide a phone line?", a: `${billingTerms.en.byoc} ${billingTerms.en.line}` },
+        { q: "Do you provide a phone line?", a: billingTerms.en.line },
         {
           q: "How much does an AI voice agent cost in Saudi Arabia?",
           a: "Our monthly plans are public: Essential SAR 990 with 9,000 credits, Growth SAR 2,900 with 29,000 credits, and Expansion SAR 6,900 with 76,666 credits. Prices exclude VAT. A call minute uses 10 credits; a billable 24-hour text conversation uses 4. There are no overage charges; setup is quoted after the demo.",

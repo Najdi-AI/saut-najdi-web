@@ -11,13 +11,13 @@ const capacity = {
 
 export const capacityCopy = {
   ar: {
-    title: "فريقك وسعة التشغيل", users: "مستخدمون من فريقك", agents: "وكلاء ذكاء اصطناعي", lines: "مكالمات متزامنة", lineCapacity: "حسب سعة خطك أو مقسمك الحالي", recordings: "حفظ التسجيلات", records: "النصوص والملخصات وسجل العملاء", active: "طوال مدة الاشتراك", support: "الرد على طلبات الدعم", quote: "حسب العقد", day: "يوماً",
-    note: "المستخدم حساب لموظف من فريقك، والوكيل مساعد ذكاء اصطناعي تُعدّه لنشاطك. تعتمد المكالمات المتزامنة على سعة خطك الهاتفي أو سعة مقسمك الحالي، وتُؤكد في العرض المكتوب.",
+    title: "فريقك وسعة التشغيل", users: "مستخدمون من فريقك", agents: "وكلاء ذكاء اصطناعي", lines: "مكالمات متزامنة", lineCapacity: "تُؤكد في العرض المكتوب", recordings: "حفظ التسجيلات", records: "النصوص والملخصات وسجل العملاء", active: "طوال مدة الاشتراك", support: "الرد على طلبات الدعم", quote: "حسب العقد", day: "يوماً",
+    note: "المستخدم حساب لموظف من فريقك، والوكيل مساعد ذكاء اصطناعي تُعدّه لنشاطك. وعدد المكالمات المتزامنة يُؤكد في العرض المكتوب.",
     draft: "مدة حفظ التسجيلات حسب الباقة: 90 يوماً لأساسي، و180 يوماً لنمو، و365 يوماً لتوسّع، ولمؤسسات حسب العقد. تُؤكد إعدادات الاحتفاظ عند التفعيل. للنصوص والملخصات وسجل العملاء مدد مستقلة.",
   },
   en: {
-    title: "Your team and operating capacity", users: "Team users", agents: "AI agents", lines: "Simultaneous calls", lineCapacity: "Based on your existing line or PBX", recordings: "Recording retention", records: "Transcripts, summaries & customer records", active: "During the subscription", support: "Support response", quote: "By contract", day: "days",
-    note: "A user is a team member's account; an AI agent is an assistant configured for your business. Simultaneous calls depend on your existing phone line or PBX capacity, confirmed in the written offer.",
+    title: "Your team and operating capacity", users: "Team users", agents: "AI agents", lines: "Simultaneous calls", lineCapacity: "Confirmed in the written offer", recordings: "Recording retention", records: "Transcripts, summaries & customer records", active: "During the subscription", support: "Support response", quote: "By contract", day: "days",
+    note: "A user is a team member's account; an AI agent is an assistant configured for your business. The number of simultaneous calls is confirmed in the written offer.",
     draft: "Recording retention: Essential 90 days, Growth 180 days, Expansion 365 days; Enterprise by contract. Retention settings are confirmed at activation. Transcripts, summaries and customer records have separate terms.",
   },
 } as const;
@@ -58,7 +58,7 @@ export function planFeatureRows(key: string, locale: Locale) {
     [t("External integrations", "تكامل الأنظمة الخارجية"), [no, t("Quoted add-on", "إضافة بعرض سعر"), t("Eligible; setup quoted", "متاح؛ التجهيز بعرض سعر"), quote]],
     [t("API access", "الوصول إلى API"), [no, no, t("Scoped access; limits in offer", "وصول محدد؛ الحدود في العرض"), quote]],
     [t("Account manager & contractual SLA", "مدير حساب واتفاقية مستوى الخدمة"), [no, no, no, quote]],
-    [t("Bring your own line / PBX (BYOC)", "ربط خطك أو مقسمك الحالي (BYOC)"), [quote, quote, quote, quote]],
+    // NAJ-1157: the "Bring your own line / PBX (BYOC)" row is held until NAJ-1167's PBX trunk call is measured.
   ] as const;
   return rows.map(([label, values], i) => ({ key: `feature-${i}`, label, value: values[index] }));
 }

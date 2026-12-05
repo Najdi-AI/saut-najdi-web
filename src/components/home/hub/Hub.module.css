@@ -51,19 +51,15 @@
   --c: var(--color-purple);
   --dot: var(--color-purple);
 }
-.board :is([data-ch="grandstream"], [data-ch="sip"]) {
-  --c: var(--color-soft-navy);
-  --dot: var(--color-off-white);
-}
 
 /* ---- the tiles: square marketing tiles ---- */
-/* The tile column never grows past its board column: a long name wraps instead (under text spacing on a phone,
-   "Grandstream" may break inside the word rather than push the page sideways). */
+/* The tile column never grows past its board column: a long name wraps instead of pushing the page sideways.
+   Three channel tiles a side while the phone-system tiles are held (NAJ-1157, hub/copy.ts). */
 .side {
   display: grid;
   grid-column: span 3;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
   gap: 8px;
 }
 .ch {
@@ -215,9 +211,7 @@
 .board:has(.ch[data-ch="instagram"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="instagram"],
 .board:has(.ch[data-ch="messenger"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="messenger"],
 .board:has(.ch[data-ch="telegram"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="telegram"],
-.board:has(.ch[data-ch="web"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="web"],
-.board:has(.ch[data-ch="grandstream"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="grandstream"],
-.board:has(.ch[data-ch="sip"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="sip"] {
+.board:has(.ch[data-ch="web"]:is(:focus-visible, [aria-pressed="true"])) .row[data-ch="web"] {
   --lit-bg: var(--secondary); /* #1C2C5C inside .on-dark */
   --lit-bar: 1;
   --lit-label: var(--foreground);
@@ -235,9 +229,7 @@
   .board:has(.ch[data-ch="instagram"]:hover) .row[data-ch="instagram"],
   .board:has(.ch[data-ch="messenger"]:hover) .row[data-ch="messenger"],
   .board:has(.ch[data-ch="telegram"]:hover) .row[data-ch="telegram"],
-  .board:has(.ch[data-ch="web"]:hover) .row[data-ch="web"],
-  .board:has(.ch[data-ch="grandstream"]:hover) .row[data-ch="grandstream"],
-  .board:has(.ch[data-ch="sip"]:hover) .row[data-ch="sip"] {
+  .board:has(.ch[data-ch="web"]:hover) .row[data-ch="web"] {
     --lit-bg: var(--secondary);
     --lit-bar: 1;
     --lit-label: var(--foreground);
@@ -261,16 +253,16 @@
   }
 }
 @media (min-width: 1101px) {
-  .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"], [data-ch="messenger"]) {
+  .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"]) {
     --from: -56px;
   }
-  .row:is([data-ch="telegram"], [data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
+  .row:is([data-ch="messenger"], [data-ch="telegram"], [data-ch="web"]) {
     --from: 56px;
   }
-  [dir="rtl"] .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"], [data-ch="messenger"]) {
+  [dir="rtl"] .row:is([data-ch="phone"], [data-ch="whatsapp"], [data-ch="instagram"]) {
     --from: 56px;
   }
-  [dir="rtl"] .row:is([data-ch="telegram"], [data-ch="web"], [data-ch="grandstream"], [data-ch="sip"]) {
+  [dir="rtl"] .row:is([data-ch="messenger"], [data-ch="telegram"], [data-ch="web"]) {
     --from: -56px;
   }
 }

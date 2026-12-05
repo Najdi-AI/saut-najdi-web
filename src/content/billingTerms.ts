@@ -1,6 +1,8 @@
 // Haroon's October 8 v4 decisions, NAJ-834. Commercial terms are not proof of runtime activation.
 // NAJ-1157: the BYOC sentence (`byoc`) and the line terms (`line`: carrier fees, number provisioning) are
 // separate keys, so the BYOC claim can be held on its own while the commercial terms stay.
+// NAJ-1157 (2026-12-05): the BYOC sentence (your own line or PBX) is held until NAJ-1167's real PBX trunk
+// call is measured; restore it by reverting this commit.
 export const billingTerms = {
   en: {
     units: "AI voice uses 10 credits per minute, billed per second for AI-handled time only. Human takeover time, including ringing and hold after handoff, is free. A text conversation uses 4 credits only if the AI replies within its 24-hour window; human-only conversations and staff AI tools are free.",
@@ -12,7 +14,6 @@ export const billingTerms = {
     trial: "1,000 shared credits over 14 days, activated by our team after a demo. Equivalent to about 100 AI voice minutes or 250 AI conversations if used for one type only. No separate per-unit caps; the trial ends after 14 days or at zero credits.",
     setup: "Setup and integration are quoted to your requirements and may be waived. Contact us for a written quote and payment arrangements; there is no fixed setup price or instant checkout.",
     cloning: "Growth: up to 1 active cloned voice. Expansion: up to 3. Each new clone costs 2 credits once it is ready. Trial and Essential use standard voices; Enterprise terms are by contract.",
-    byoc: "At launch, connect your own phone line or PBX (BYOC).",
     line: "Telephone carrier fees are separate. Number provisioning and capacity must be confirmed with our team before activation.",
   },
   ar: {
@@ -25,7 +26,6 @@ export const billingTerms = {
     trial: "1,000 نقطة مشتركة خلال 14 يوماً، يفعّلها فريقنا بعد عرض تعريفي. تعادل نحو 100 دقيقة مع الذكاء الاصطناعي أو 250 محادثة إذا استُخدمت لنوع واحد فقط. لا حدود منفصلة لكل نوع؛ تنتهي التجربة بعد 14 يوماً أو عند نفاد النقاط.",
     setup: "التجهيز والربط بعرض سعر حسب احتياج منشأتك، وقد تُعفى رسومهما. تواصل معنا للحصول على عرض مكتوب وترتيبات الدفع؛ لا سعر ثابت للتجهيز ولا شراء فوري.",
     cloning: "نمو: صوت مستنسخ نشط واحد كحد أقصى. توسّع: حتى 3 أصوات نشطة. كل صوت جديد يستهلك نقطتين مرة واحدة عند جاهزيته. التجربة وأساسي تستخدمان الأصوات الجاهزة؛ ومؤسسات حسب العقد.",
-    byoc: "عند الإطلاق، اربط خطك الهاتفي أو مقسمك الحالي (BYOC).",
     line: "رسوم مشغل الاتصالات منفصلة. يُؤكد تجهيز الأرقام وسعة الخط مع فريقنا قبل التفعيل.",
   },
 } as const;

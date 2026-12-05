@@ -12,6 +12,7 @@ import {
 } from "./site";
 import { localePath, type Locale } from "./i18n";
 import { SOCIAL } from "@/content/social";
+import { whatsappVia } from "@/content/channels";
 
 /**
  * JSON-LD builders (blueprint §8.7 + schema map). No `Review`, no
@@ -52,6 +53,8 @@ const KNOWS_ABOUT = {
     "التعرف على الكلام العربي",
     "قواعد المعرفة العربية",
     "واتساب للأعمال",
+    "إنستغرام",
+    "ماسنجر",
     "تيليجرام",
     "نظام حماية البيانات الشخصية السعودي (PDPL)",
   ],
@@ -66,6 +69,8 @@ const KNOWS_ABOUT = {
     "Arabic speech recognition",
     "Arabic knowledge bases",
     "WhatsApp Business",
+    "Instagram",
+    "Messenger",
     "Telegram",
     "Saudi Personal Data Protection Law (PDPL)",
   ],
@@ -180,7 +185,8 @@ export function softwareApplication(locale: Locale): JsonLd {
           "إشراف مباشر: استماع وهمس واستلام المكالمة من لوحة التحكم",
           "قاعدة معرفة عربية من ملفات PDF وWord مع تعرّف ضوئي عربي",
           "حجوزات ومواعيد تلقائية مع تقويم للفريق",
-          "قنوات نصية: واتساب وتيليجرام ودردشة الموقع في صندوق موحد",
+          // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
+          `قنوات نصية: واتساب ${whatsappVia.ar} وإنستغرام وماسنجر وتيليجرام ودردشة الموقع في صندوق موحد`,
           "لوحة تحكم بسجل المكالمات والنصوص والتسجيلات والملخصات",
           "سجل تدقيق غير قابل للتعديل واحتفاظ بالتسجيلات حسب الباقة والعقد",
         ]
@@ -190,7 +196,7 @@ export function softwareApplication(locale: Locale): JsonLd {
           "Live supervision: listen, whisper, or take over from the dashboard",
           "Arabic knowledge base from PDF/Word documents with true Arabic OCR",
           "Automatic bookings with a team-managed reservations calendar",
-          "Text channels: WhatsApp, Telegram and website chat in one inbox",
+          `Text channels: WhatsApp ${whatsappVia.en}, Instagram, Messenger, Telegram and website chat in one inbox`,
           "Dashboard with call logs, transcripts, recordings and summaries",
           "Append-only audit log and recording retention according to the plan and contract",
         ];

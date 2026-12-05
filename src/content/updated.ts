@@ -10,6 +10,13 @@
  * Keys are the sitemap's path keys ("" → "home").
  */
 export const updated: Record<string, string> = {
+  // 2026-12-05 (NAJ-1157): the channel claims now match what production serves. The own-PBX / BYOC
+  // lines are held (home channels hub, pricing, faq) and the approved WhatsApp wording ("WhatsApp
+  // through your own Meta Business app, set up by hand", content/channels.ts) lands on the WhatsApp
+  // item of the five product pages (the shared channels section), faq, and the clinics, restaurants
+  // and retail solution pages; every channel list stays whole. Instagram and Messenger join those
+  // lists (decision 266), plus the home hub and plan walk and the pricing table. Knowledge-base, human-handoff, agent-builder, restaurants and retail move to
+  // 2026-12-05; the others were already dated 2026-12-05 by decision 261.
   // 2026-12-05 (decision 261): the per-plan recording retention wording is back
   // (it reverts NAJ-1109's 90-day wording), on the same pages it touched: home, faq,
   // pricing, privacy, dpa, security, the voice-agent and dashboard product pages, and
@@ -24,21 +31,21 @@ export const updated: Record<string, string> = {
   // stands.
   home: "2026-12-05",
   "how-it-works": "2026-11-23",
-  "product/human-handoff": "2026-11-23",
+  "product/human-handoff": "2026-12-05",
   // Wave 2 — first publication date of the nine pages in spec P2-22.
   "product/voice-agent": "2026-12-05",
-  "product/knowledge-base": "2026-11-23",
+  "product/knowledge-base": "2026-12-05",
   "product/dashboard": "2026-12-05",
-  "product/agent-builder": "2026-08-09",
+  "product/agent-builder": "2026-12-05",
   // 2026-08-11 vendor-name scrub: these three carry the processor-category
   // phrasing that replaced named platforms. Restaurants and Retail were
   // edited the same day but only for the dark theme and tap-target fixes —
   // styling is explicitly not a content change, so their dates stand.
   "solutions/clinics": "2026-12-05",
-  "solutions/restaurants": "2026-11-23",
+  "solutions/restaurants": "2026-12-05",
   "solutions/hotels": "2026-12-05",
   "solutions/real-estate": "2026-12-05",
-  "solutions/retail": "2026-11-23",
+  "solutions/retail": "2026-12-05",
   // 2026-08-10 vendor-name scrub across legal.ts, faq.ts and SecurityPage —
   // named platforms became processor categories plus list-on-request, which
   // rewrote visible disclosure copy on every one of these.

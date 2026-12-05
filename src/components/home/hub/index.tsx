@@ -21,14 +21,14 @@ const Run = ({ text }: { text: Text }) =>
     </>
   );
 
+// NAJ-1157: three channel tiles a side while the phone-system tiles are held (see copy.ts).
 const SIDES: Channel[][] = [
-  ["phone", "whatsapp", "telegram"],
-  ["web", "grandstream", "sip"],
+  ["phone", "whatsapp", "instagram"],
+  ["messenger", "telegram", "web"],
 ];
-const PBX: Channel[] = ["grandstream", "sip"];
 
 /**
- * Channels and phone systems (Try 3 `#hub`): the channel tiles around one
+ * Channels (Try 3 `#hub`): the channel tiles around one
  * shared inbox. Each tile takes its own colour on hover, keyboard focus and
  * tap, and the inbox rows from that channel light up with it, so the
  * section shows where each channel's messages land. The inbox is a
@@ -37,7 +37,7 @@ const PBX: Channel[] = ["grandstream", "sip"];
 export function Hub({ locale }: { locale: Locale }) {
   const t = hubCopy[locale];
   const sides = SIDES.map((group) =>
-    group.map((ch): Tile => ({ ch, name: <Run text={t.tiles[ch]} />, kind: PBX.includes(ch) ? t.pbx : t.channel })),
+    group.map((ch): Tile => ({ ch, name: <Run text={t.tiles[ch]} />, kind: t.channel })),
   );
   return (
     <section id="hub" aria-labelledby="hub-title" className="px-5 pt-24 sm:px-8 lg:pt-40">

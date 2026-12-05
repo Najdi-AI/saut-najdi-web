@@ -247,7 +247,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
             <p className="mt-3 text-muted-foreground">{locale === "ar" ? "حصة واحدة مشتركة. لا خصم إضافياً لمعالجة المكالمة." : "One shared pool. No additional call-processing credit deduction."}</p>
           </Row>
           <Row title={t.conditionTitle}>
-            <ul className="list-disc space-y-3 ps-5">{[terms.zero, terms.more, terms.packs, terms.annual, terms.expiry, terms.setup, terms.byoc].map((c) => <li key={c}>{isolatePercents(c)}</li>)}</ul>
+            <ul className="list-disc space-y-3 ps-5">{[terms.zero, terms.more, terms.packs, terms.annual, terms.expiry, terms.setup, `${terms.byoc} ${terms.line}`].map((c) => <li key={c}>{isolatePercents(c)}</li>)}</ul>
           </Row>
         </div>
       </Section>

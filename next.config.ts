@@ -125,18 +125,36 @@ const nextConfig: NextConfig = {
      * nothing today and removes that trap. A pixel is a SCRIPT, so a permissive
      * img-src/connect-src alone would not have saved it.
      */
+    /**
+     * For Snapchat the loader host alone is not enough. The loader
+     * (sc-static.net/scevent.min.js) then pulls a per-pixel config SCRIPT from
+     * this host (/config/...), opens a hidden cookie-match IFRAME on it
+     * (/cm/i) and beacons events to it (/p). With only the loader allowed, the
+     * enforced policy blocked the config script and the iframe on every page
+     * view in production (live Playwright run, 2026-12-05); the beacon was
+     * only flagged, since connect-src is report-only.
+     * Exact hosts only. Once its config loads, the pixel also beacons to
+     * SNAP_TRACKER_V6 (/p over IPv6; seen in a local replay of the real loader
+     * and config, 2026-12-05), so that host joins connect-src and nothing
+     * else. tr-shadow, Snap's test mode, stays out.
+     */
+    const SNAP_TRACKER = "https://tr.snapchat.com";
+    const SNAP_TRACKER_V6 = "https://tr6.snapchat.com";
+
     const PIXELS = [
       "https://connect.facebook.net", // Meta
       "https://snap.licdn.com", // LinkedIn Insight
       "https://static.ads-twitter.com", // X
       "https://analytics.tiktok.com", // TikTok
-      "https://sc-static.net", // Snapchat
+      "https://sc-static.net", // Snapchat loader
+      SNAP_TRACKER, // Snapchat config script + /p beacon (see above)
       "https://www.google-analytics.com",
       "https://www.googleadservices.com",
     ];
 
     const scriptSrc = `script-src 'self' 'unsafe-inline' 'unsafe-eval' ${GTM} ${CAL.join(" ")} ${WIDGET_ORIGIN} https://va.vercel-scripts.com ${PIXELS.join(" ")}`;
-    const frameSrc = `frame-src 'self' ${CAL.join(" ")} ${WIDGET_ORIGIN} ${GTM}`;
+    // SNAP_TRACKER serves the pixel's hidden cookie-match iframe (/cm/i).
+    const frameSrc = `frame-src 'self' ${CAL.join(" ")} ${WIDGET_ORIGIN} ${GTM} ${SNAP_TRACKER}`;
 
     /**
      * Enforced: the structural directives (inert here — see above) plus
@@ -174,7 +192,7 @@ const nextConfig: NextConfig = {
       // hosts, and enumerating them from outside the container is guesswork.
       "img-src 'self' data: blob: https:",
       "font-src 'self' data:",
-      `connect-src 'self' ${GTM} https://*.google-analytics.com https://*.analytics.google.com ${CAL.join(" ")} ${WIDGET_ORIGIN} https://va.vercel-scripts.com ${PIXELS.join(" ")}`,
+      `connect-src 'self' ${GTM} https://*.google-analytics.com https://*.analytics.google.com ${CAL.join(" ")} ${WIDGET_ORIGIN} https://va.vercel-scripts.com ${PIXELS.join(" ")} ${SNAP_TRACKER_V6}`,
       frameSrc,
       "worker-src 'self' blob:",
       "base-uri 'self'",

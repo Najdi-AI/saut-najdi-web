@@ -1,4 +1,5 @@
 import { billingTerms } from "@/content/billingTerms";
+import { whatsappVia } from "@/content/channels";
 import type { FaqItem } from "@/lib/schema";
 import type { Locale } from "@/lib/i18n";
 
@@ -93,7 +94,8 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "يشتغل على واتساب والرسائل؟",
-          a: "صوت نجدي مو بس مكالمات — يغطي القنوات النصية بعد: واتساب وتيليجرام ودردشة موقعك، كلها تجتمع في صندوق واحد لفريقك، وموظفك يقدر يدخل على أي محادثة بأي لحظة.",
+          // NAJ-1157: the list stays whole; only the WhatsApp item says how it connects (content/channels.ts).
+          a: `صوت نجدي مو بس مكالمات — يغطي القنوات النصية بعد: واتساب ${whatsappVia.ar} وتيليجرام ودردشة موقعك، كلها تجتمع في صندوق واحد لفريقك، وموظفك يقدر يدخل على أي محادثة بأي لحظة.`,
         },
         {
           q: "أقدر أجمع المكالمات والواتساب والتيليجرام في مكان واحد؟",
@@ -220,7 +222,7 @@ export const faqGroups: Record<Locale, FaqGroup[]> = {
       items: [
         {
           q: "Does it work on WhatsApp and messages?",
-          a: "Saut Najdi covers text channels alongside calls: WhatsApp, Telegram and your website chat — all landing in one inbox for your team, where an employee can step into any conversation at any moment.",
+          a: `Saut Najdi covers text channels alongside calls: WhatsApp ${whatsappVia.en}, Telegram and your website chat — all landing in one inbox for your team, where an employee can step into any conversation at any moment.`,
         },
         {
           q: "Can I bring calls, WhatsApp and Telegram into one place?",

@@ -1,6 +1,7 @@
 import type { Locale } from "@/lib/i18n";
 import { Reveal } from "@/components/Reveal";
 import { Section } from "@/components/page/Section";
+import { whatsappSetup } from "@/content/channels";
 
 /**
  * Omnichannel section — every customer channel, one inbox, one agent.
@@ -19,7 +20,8 @@ const t = {
     closing: "صندوق واحد، وكيل واحد، وسياق كامل عند التحويل للموظف.",
     channels: [
       { key: "calls", name: "المكالمات", line: "يرد بلهجة عميلك ويحجز داخل نفس المكالمة." },
-      { key: "whatsapp", name: "واتساب للأعمال", line: "يجاوب ويتابع في نفس المحادثة اللي بدأها العميل." },
+      // NAJ-1157: how WhatsApp really connects (content/channels.ts).
+      { key: "whatsapp", name: "واتساب للأعمال", line: whatsappSetup.ar },
       { key: "telegram", name: "تيليجرام", line: "نفس الوكيل ونفس المعلومات، على تيليجرام." },
       { key: "sms", name: "الرسائل النصية", line: "تذكير وتأكيد يوصل لكل جوال." },
       { key: "email", name: "البريد الإلكتروني", line: "استفسارات البريد تدخل نفس الصندوق." },
@@ -33,7 +35,7 @@ const t = {
     closing: "One inbox, one agent, full context at handoff.",
     channels: [
       { key: "calls", name: "Phone calls", line: "Answers in your customer's dialect and books inside the call." },
-      { key: "whatsapp", name: "WhatsApp Business", line: "Replies and follows up in the thread the customer started." },
+      { key: "whatsapp", name: "WhatsApp Business", line: whatsappSetup.en },
       { key: "telegram", name: "Telegram", line: "The same agent, the same knowledge, on Telegram." },
       { key: "sms", name: "SMS", line: "Reminders and confirmations that reach every phone." },
       { key: "email", name: "Email", line: "Email enquiries land in the same inbox." },
